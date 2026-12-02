@@ -1,0 +1,572 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundSub(name=/118/split/4, inputs=[/117, /118/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/117, inputs=[/116, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundExp(name=/118/split/5, inputs=[/118/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundMul(name=/118/mul, inputs=[/118/split/5, /118/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundSub(name=/195/split/4, inputs=[/194, /195/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/194, inputs=[/193, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundExp(name=/195/split/5, inputs=[/195/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundMul(name=/195/mul, inputs=[/195/split/5, /195/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/348, inputs=[/284, /347], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/406, inputs=[/405, /3], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3072x3072 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundTranspose(name=/398, inputs=[/397], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundTranspose(name=/403, inputs=[/394], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundTranspose(name=/402, inputs=[/401], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundTranspose(name=/465, inputs=[/438], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2016x2016 for node BoundSub(name=/335/split/4, inputs=[/334, /335/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2016x2016 for node BoundExp(name=/335/split/5, inputs=[/335/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2016x2016 for node BoundMul(name=/335/mul, inputs=[/335/split/5, /335/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2688x2688 for node BoundTranspose(name=/398, inputs=[/397], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2688x2688 for node BoundTranspose(name=/403, inputs=[/394], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1764x1764 for node BoundSub(name=/407/split/4, inputs=[/406, /407/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1764x1764 for node BoundExp(name=/407/split/5, inputs=[/407/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1764x1764 for node BoundMul(name=/407/mul, inputs=[/407/split/5, /407/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2688x2688 for node BoundTranspose(name=/402, inputs=[/401], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2688x2688 for node BoundTranspose(name=/465, inputs=[/438], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2016x2016 for node BoundSub(name=/468/split/4, inputs=[/467, /468/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2016x2016 for node BoundExp(name=/468/split/5, inputs=[/468/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2016x2016 for node BoundMul(name=/468/mul, inputs=[/468/split/5, /468/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+mini clean-up: 20 problems, method CROWN, device cuda
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[1/20] certified eps 7.13e-04  attack eps None  (3 branching steps, 132s)  enter the room through the door that is not red drive throug
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2176x2176 for node BoundTranspose(name=/398, inputs=[/397], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2176x2176 for node BoundTranspose(name=/403, inputs=[/394], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1156x1156 for node BoundSub(name=/407/split/4, inputs=[/406, /407/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1156x1156 for node BoundExp(name=/407/split/5, inputs=[/407/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1156x1156 for node BoundMul(name=/407/mul, inputs=[/407/split/5, /407/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2176x2176 for node BoundTranspose(name=/402, inputs=[/401], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2176x2176 for node BoundTranspose(name=/465, inputs=[/438], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[2/20] certified eps 1.87e-02  attack eps None  (5 branching steps, 165s)  walk pass the blue room into the yellow room
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[3/20] certified eps 2.33e-02  attack eps None  (5 branching steps, 161s)  move through the green room to the blue room
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:475: UserWarning: There is an inf value in the bias of LiRPA bounds.
+  warnings.warn('There is an inf value in the bias of LiRPA bounds.')
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[4/20] certified eps 1.55e-02  attack eps None  (5 branching steps, 183s)  pass through the small green room to get to the large yellow
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/398, inputs=[/397], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/403, inputs=[/394], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/402, inputs=[/401], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1280x1280 for node BoundTranspose(name=/465, inputs=[/438], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1456x1456 for node BoundSub(name=/335/split/4, inputs=[/334, /335/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1456x1456 for node BoundExp(name=/335/split/5, inputs=[/335/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1456x1456 for node BoundMul(name=/335/mul, inputs=[/335/split/5, /335/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3584x3584 for node BoundTranspose(name=/398, inputs=[/397], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3584x3584 for node BoundTranspose(name=/403, inputs=[/394], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3136x3136 for node BoundSub(name=/407/split/4, inputs=[/406, /407/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3136x3136 for node BoundExp(name=/407/split/5, inputs=[/407/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3136x3136 for node BoundMul(name=/407/mul, inputs=[/407/split/5, /407/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3584x3584 for node BoundTranspose(name=/402, inputs=[/401], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 3584x3584 for node BoundTranspose(name=/465, inputs=[/438], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1456x1456 for node BoundSub(name=/468/split/4, inputs=[/467, /468/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1456x1456 for node BoundExp(name=/468/split/5, inputs=[/468/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1456x1456 for node BoundMul(name=/468/mul, inputs=[/468/split/5, /468/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[5/20] certified eps 1.19e-03  attack eps None  (6 branching steps, 228s)  go through the green or red room to reach the blue room
+[6/20] certified eps 2.66e-02  attack eps None  (5 branching steps, 182s)  the robot moves through the blue room to get to the green ro
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1408x1408 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[7/20] certified eps 2.36e-02  attack eps None  (3 branching steps, 83s)  enter the green room without entering a red room
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[8/20] certified eps 1.28e-02  attack eps None  (5 branching steps, 131s)  move through the yellow room into the green room
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1092x1092 for node BoundSub(name=/335/split/4, inputs=[/334, /335/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1092x1092 for node BoundExp(name=/335/split/5, inputs=[/335/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1092x1092 for node BoundMul(name=/335/mul, inputs=[/335/split/5, /335/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1092x1092 for node BoundSub(name=/468/split/4, inputs=[/467, /468/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1092x1092 for node BoundExp(name=/468/split/5, inputs=[/468/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1092x1092 for node BoundMul(name=/468/mul, inputs=[/468/split/5, /468/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[9/20] certified eps 2.06e-02  attack eps None  (3 branching steps, 104s)  don t go through the red room towards the green room
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[10/20] certified eps 1.28e-02  attack eps None  (5 branching steps, 121s)  go to the yellow room then the green room
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[11/20] certified eps 3.53e-03  attack eps None  (6 branching steps, 157s)  go through the red or green to get to the blue room
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2432x2432 for node BoundTranspose(name=/398, inputs=[/397], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2432x2432 for node BoundTranspose(name=/403, inputs=[/394], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1444x1444 for node BoundSub(name=/407/split/4, inputs=[/406, /407/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1444x1444 for node BoundExp(name=/407/split/5, inputs=[/407/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1444x1444 for node BoundMul(name=/407/mul, inputs=[/407/split/5, /407/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2432x2432 for node BoundTranspose(name=/402, inputs=[/401], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2432x2432 for node BoundTranspose(name=/465, inputs=[/438], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[12/20] certified eps 2.31e-02  attack eps None  (6 branching steps, 157s)  move through the red room to the green room
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1568x1568 for node BoundSub(name=/335/split/4, inputs=[/334, /335/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1568x1568 for node BoundExp(name=/335/split/5, inputs=[/335/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1568x1568 for node BoundMul(name=/335/mul, inputs=[/335/split/5, /335/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1568x1568 for node BoundSub(name=/468/split/4, inputs=[/467, /468/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1568x1568 for node BoundExp(name=/468/split/5, inputs=[/468/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1568x1568 for node BoundMul(name=/468/mul, inputs=[/468/split/5, /468/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[13/20] certified eps 1.70e-02  attack eps None  (6 branching steps, 159s)  enter the yellow or red room and then continue to the blue r
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundSub(name=/118/split/4, inputs=[/117, /118/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundExp(name=/118/split/5, inputs=[/118/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundMul(name=/118/mul, inputs=[/118/split/5, /118/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundSub(name=/195/split/4, inputs=[/194, /195/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundExp(name=/195/split/5, inputs=[/195/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundMul(name=/195/mul, inputs=[/195/split/5, /195/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2048x2048 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1088x1088 for node BoundSub(name=/335/split/4, inputs=[/334, /335/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1088x1088 for node BoundExp(name=/335/split/5, inputs=[/335/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1088x1088 for node BoundMul(name=/335/mul, inputs=[/335/split/5, /335/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1088x1088 for node BoundSub(name=/468/split/4, inputs=[/467, /468/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1088x1088 for node BoundExp(name=/468/split/5, inputs=[/468/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1088x1088 for node BoundMul(name=/468/mul, inputs=[/468/split/5, /468/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundSub(name=/335/split/4, inputs=[/334, /335/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundExp(name=/335/split/5, inputs=[/335/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundMul(name=/335/mul, inputs=[/335/split/5, /335/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundSub(name=/468/split/4, inputs=[/467, /468/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundExp(name=/468/split/5, inputs=[/468/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1792x1792 for node BoundMul(name=/468/mul, inputs=[/468/split/5, /468/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[14/20] certified eps 5.92e-03  attack eps None  (6 branching steps, 200s)  go through the yellow room or the red room to get to the gre
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[15/20] certified eps 5.63e-03  attack eps None  (5 branching steps, 127s)  go through the green room into the red room
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[16/20] certified eps 9.39e-03  attack eps None  (5 branching steps, 510s)  go into the yellow room and enter the green room
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1536x1536 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[17/20] certified eps 1.70e-02  attack eps None  (5 branching steps, 449s)  the robot goes to the blue to get to the red
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[18/20] certified eps 2.73e-02  attack eps None  (5 branching steps, 108s)  enter the blue room then enter the green room
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[19/20] certified eps 9.96e-03  attack eps None  (3 branching steps, 86s)  go to the green room but avoid the red room
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1296x1296 for node BoundSub(name=/118/split/4, inputs=[/117, /118/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1296x1296 for node BoundExp(name=/118/split/5, inputs=[/118/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1296x1296 for node BoundMul(name=/118/mul, inputs=[/118/split/5, /118/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1296x1296 for node BoundSub(name=/195/split/4, inputs=[/194, /195/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1296x1296 for node BoundExp(name=/195/split/5, inputs=[/195/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1296x1296 for node BoundMul(name=/195/mul, inputs=[/195/split/5, /195/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 2304x2304 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1512x1512 for node BoundSub(name=/335/split/4, inputs=[/334, /335/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1512x1512 for node BoundExp(name=/335/split/5, inputs=[/335/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1512x1512 for node BoundMul(name=/335/mul, inputs=[/335/split/5, /335/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1512x1512 for node BoundSub(name=/468/split/4, inputs=[/467, /468/split/3], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1512x1512 for node BoundExp(name=/468/split/5, inputs=[/468/split/4], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1512x1512 for node BoundMul(name=/468/mul, inputs=[/468/split/5, /468/reciprocal], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/480, inputs=[/478, /479], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMul(name=/484, inputs=[/483, /56], perturbed=True). Replacing with +inf.
+[Interval Warning] NaN detected in lower bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with -inf.
+[Interval Warning] NaN detected in upper bounds of node BoundMatMul(name=/487, inputs=[/485, /486], perturbed=True). Replacing with +inf.
+[20/20] certified eps 4.38e-04  attack eps None  (3 branching steps, 99s)  without stepping on green spaces move into the blue room the
+wrote runs/acc/sem_k0.1_20k_detach/portfolio_eps.json

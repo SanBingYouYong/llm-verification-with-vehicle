@@ -1,0 +1,33 @@
+[1/5] done (57s)
+[2/5] done (167s)
+[3/5] done (301s)
+[4/5] done (363s)
+[5/5] done (461s)
+  complex/CROWN {'ok': 77, 'UNSOUND': 0, 'nan': 0, 'assert': 1, 'worst_gap': -0.017952680587768555, 'certified': 34}
+  lse/CROWN    {'ok': 78, 'UNSOUND': 0, 'nan': 0, 'assert': 0, 'worst_gap': -0.00787961483001709, 'certified': 35}
+  lse/IBP      {'ok': 78, 'UNSOUND': 0, 'nan': 0, 'assert': 0, 'worst_gap': -0.06553089618682861, 'certified': 77}
+  complex/IBP  {'ok': 22, 'UNSOUND': 0, 'nan': 0, 'assert': 56, 'worst_gap': -2.0458059310913086, 'certified': 0}
+wrote runs/e6/soundness_eps0.02_eps.json
+
+
+[1/5] done (57s)
+[2/5] done (100s)
+[3/5] done (144s)
+
+[4/5] done (172s)
+[5/5] done (225s)
+  complex/CROWN {'ok': 23, 'UNSOUND': 0, 'nan': 0, 'assert': 23, 'worst_gap': 6.008148193359375e-05, 'certified': 23}
+  lse/CROWN    {'ok': 18, 'UNSOUND': 0, 'nan': 28, 'assert': 0, 'worst_gap': 0.0001125335693359375, 'certified': 18}
+  lse/IBP      {'ok': 46, 'UNSOUND': 0, 'nan': 0, 'assert': 0, 'worst_gap': 4.76837158203125e-07, 'certified': 46}
+  complex/IBP  {'ok': 23, 'UNSOUND': 0, 'nan': 0, 'assert': 23, 'worst_gap': 9.5367431640625e-07, 'certified': 23}
+wrote runs/e6/soundness_sem_semantic.json
+[1/5] done (55s)
+[2/5] done (86s)
+[3/5] done (145s)
+[4/5] done (199s)
+[5/5] done (241s)
+  complex/CROWN {'ok': 41, 'UNSOUND': 0, 'nan': 0, 'assert': 1, 'worst_gap': -0.009701728820800781, 'certified': 33}
+  lse/CROWN    {'ok': 25, 'UNSOUND': 0, 'nan': 17, 'assert': 0, 'worst_gap': -0.013439178466796875, 'certified': 22}
+  lse/IBP      {'ok': 42, 'UNSOUND': 0, 'nan': 0, 'assert': 0, 'worst_gap': -136578257125376.0, 'certified': 0}
+  complex/IBP  {'ok': 0, 'UNSOUND': 0, 'nan': 0, 'assert': 42, 'worst_gap': -inf, 'certified': 0}
+wrote runs/e6/soundness_vanilla_eps.json

@@ -1,0 +1,97 @@
+[
+ {
+  "problem": 10,
+  "natural": "go through red room to green room",
+  "verdict": "verified",
+  "wall_s": 497.39884519577026,
+  "n_queries": 9,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_lower_bound": 0.7324485778808594,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-acvvf9yw",
+    "patched": true,
+    "lower_bound": 2.646786689758301,
+    "pgd_margin": 2.64678764,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 38.35046100616455,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-dlmu1_ku",
+    "patched": true,
+    "lower_bound": 4.750578880310059,
+    "pgd_margin": 4.7505827,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 40.82365036010742,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-d17h515v",
+    "patched": true,
+    "lower_bound": 4.615422248840332,
+    "pgd_margin": 4.6154232,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 42.44239139556885,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-8b4ww5xb",
+    "patched": true,
+    "lower_bound": 9.307941436767578,
+    "pgd_margin": 9.30794239,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 41.731645822525024,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-v35nyj_r",
+    "patched": true,
+    "lower_bound": 9.692307472229004,
+    "pgd_margin": 9.69230843,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 36.75646734237671,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-5ufeqdtr",
+    "patched": true,
+    "lower_bound": 0.876673698425293,
+    "pgd_margin": 0.8766737,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 36.629619121551514,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-pofwdhog",
+    "patched": true,
+    "lower_bound": 6.894305229187012,
+    "pgd_margin": 6.89430904,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.91591024398804,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-5j_m4yg1",
+    "patched": true,
+    "lower_bound": 11.049880027770996,
+    "pgd_margin": 11.04988384,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 32.828579902648926,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p10/abcrown_work/vnnlib-abcrown-6ary1pt5",
+    "patched": true,
+    "lower_bound": 0.7324485778808594,
+    "pgd_margin": 0.73244858,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 33.499393463134766,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 9/9 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ }
+]

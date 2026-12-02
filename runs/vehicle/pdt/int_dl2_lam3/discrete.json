@@ -1,0 +1,129 @@
+{
+  "domain": "clean-up",
+  "model": "runs/vehicle/pdt/int_dl2_lam3/model.pt",
+  "rows": [
+    {
+      "natural": "move until you are one square into the yellow room",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 2
+    },
+    {
+      "natural": "travel through the red square room to the large green rectangular room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "walk to the blue room while avoiding the green room",
+      "n_combos": 3,
+      "n_correct": 3,
+      "n_varying": 1
+    },
+    {
+      "natural": "move to the large blue room by passing through the small yellow room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go to red room and then green room",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 2
+    },
+    {
+      "natural": "go to the red room and get behind the chair and push it to the blue room",
+      "n_combos": 36,
+      "n_correct": 36,
+      "n_varying": 3
+    },
+    {
+      "natural": "go to the green room through blue",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "avoid the yellow room and end at the green rectangular room",
+      "n_combos": 1,
+      "n_correct": 1,
+      "n_varying": 0
+    },
+    {
+      "natural": "go to red room go to green room",
+      "n_combos": 144,
+      "n_correct": 144,
+      "n_varying": 4
+    },
+    {
+      "natural": "go through the yellow room or the red room to get to the green room",
+      "n_combos": 72,
+      "n_correct": 72,
+      "n_varying": 4
+    },
+    {
+      "natural": "robot goes through red and ends up in blue",
+      "n_combos": 2,
+      "n_correct": 2,
+      "n_varying": 1
+    },
+    {
+      "natural": "go into the red room and enter the blue room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "avoiding the yellow rectangle travel to the blue area",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 2
+    },
+    {
+      "natural": "go up through the yellow room into the blue room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "avoid the yellow room and end at the blue rectangular room",
+      "n_combos": 1,
+      "n_correct": 1,
+      "n_varying": 0
+    },
+    {
+      "natural": "go through red to green room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go to the green room through the blue one",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "the robot has to go through the red or yellow room to get to the blue room",
+      "n_combos": 216,
+      "n_correct": 216,
+      "n_varying": 5
+    },
+    {
+      "natural": "go to the blue",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 2
+    },
+    {
+      "natural": "go to the green room through the yellow room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    }
+  ],
+  "all_correct": 20,
+  "n": 20,
+  "paraphrase_accuracy": 1.0
+}

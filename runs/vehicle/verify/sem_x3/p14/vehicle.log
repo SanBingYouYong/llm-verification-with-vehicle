@@ -1,0 +1,9 @@
+<repo>/.venv/bin/vehicle verify -s <repo>/vehicle/ltl_robust.vcl -n translator:runs/vehicle/verify/sem_x3/p14/translator.onnx -d lower:runs/vehicle/verify/sem_x3/p14/lower.idx -d upper:runs/vehicle/verify/sem_x3/p14/upper.idx -d gold:runs/vehicle/verify/sem_x3/p14/gold.idx -d competitor:runs/vehicle/verify/sem_x3/p14/competitor.idx -p inputLength:11 -p outputLength:7 -v <workspace>/vehicle-abcrown/bin/vnnlib-abcrown -a --timeout 300 --config <repo>/vehicle/verify/abcrown_ibp_lse.yaml --no-sat-print
+
+  certified [......................................................] 0/5 queries
+  certified [==========>...........................................] 1/5 queries
+Verifying properties:
+
+    result: [93m?[m - alpha-beta-CROWN timed out
+
+--- stderr ---

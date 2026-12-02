@@ -1,0 +1,17 @@
+{
+ "problem": 1,
+ "natural": "move into the green room and stay on the first square you end up on",
+ "canonical": "finally go to the green room",
+ "n_enc": 16,
+ "d_model": 128,
+ "T": 7,
+ "V": 196,
+ "region": "semantic",
+ "scale": 0.002,
+ "n_branching": 3,
+ "n_competitor_pairs": 5,
+ "box_width_max": 0.010772705078125,
+ "onnx_vs_torch_max_abs": 2.5272369384765625e-05,
+ "model_path": "runs/tiny/clean-up_novar/model.pt",
+ "problems_pt": "runs/e1/problems/novar_clean-up.pt"
+}

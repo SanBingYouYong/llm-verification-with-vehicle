@@ -1,0 +1,22 @@
+mini clean-up: 20 problems, method CROWN, device cuda
+[1/20] certified eps 2.85e-03  attack eps None  (5 branching steps, 70s)  move to the blue room and move into the green room
+[2/20] certified eps 4.51e-03  attack eps None  (3 branching steps, 43s)  move into the green room and stay on the first square you en
+[3/20] certified eps 2.44e-03  attack eps None  (5 branching steps, 85s)  robot c move to the yellow room and then move to the green r
+[4/20] certified eps 9.17e-03  attack eps None  (5 branching steps, 63s)  walk through the blue room until you reach the red room
+[5/20] certified eps 7.82e-03  attack eps None  (3 branching steps, 51s)  enter the room that isn t yellow and then proceed to the red
+[6/20] certified eps 2.41e-03  attack eps None  (3 branching steps, 51s)  go only through rooms that are not yellow to get to the blue
+[7/20] certified eps 5.41e-03  attack eps None  (3 branching steps, 47s)  go only through rooms that are not red to get to the blue ro
+[8/20] certified eps 4.67e-03  attack eps None  (6 branching steps, 94s)  go through the yellow or red room and enter the green room
+[9/20] certified eps 4.65e-03  attack eps None  (3 branching steps, 36s)  move to the pink room
+[10/20] certified eps 4.41e-03  attack eps None  (5 branching steps, 62s)  go into the red room through the blue room
+[11/20] certified eps 3.37e-03  attack eps None  (5 branching steps, 64s)  go to the red area through green area
+[12/20] certified eps 5.01e-03  attack eps None  (3 branching steps, 47s)  don t go through the red room while going to the green room
+[13/20] certified eps 2.23e-03  attack eps None  (5 branching steps, 67s)  go towards the blue room through the yellow room
+[14/20] certified eps 2.97e-03  attack eps None  (3 branching steps, 44s)  go to the blue room without going through the green room
+[15/20] certified eps 4.83e-03  attack eps None  (5 branching steps, 66s)  go to the blue room only and then the yellow room only
+[16/20] certified eps 3.19e-03  attack eps None  (6 branching steps, 89s)  move through the red room to get to the blue room
+[17/20] certified eps 5.03e-03  attack eps None  (3 branching steps, 38s)  go to the red room without using the yellow room
+[18/20] certified eps 6.54e-03  attack eps None  (3 branching steps, 40s)  go to the green room avoiding the yellow room
+[19/20] certified eps 3.82e-03  attack eps None  (3 branching steps, 46s)  the robot avoids the green room in going towards the blue ro
+[20/20] certified eps 4.02e-03  attack eps None  (3 branching steps, 49s)  go only through rooms that are not yellow to get to the red 
+wrote runs/e3/portfolio_semantic_novar_clean-up.json

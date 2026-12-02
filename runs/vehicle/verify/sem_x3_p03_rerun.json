@@ -1,0 +1,25 @@
+[
+ {
+  "problem": 3,
+  "natural": "avoiding the red rectangle travel to the blue area",
+  "verdict": "unknown",
+  "wall_s": 182.44810247421265,
+  "n_queries": 1,
+  "region": "semantic",
+  "scale": 3.0,
+  "min_ibp_lower_bound": -1459667.25,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem_x3/p03/abcrown_work/vnnlib-abcrown-smzhikld",
+    "patched": true,
+    "ibp_lower_bound": -1459667.25,
+    "pgd_margin": 1.63168526,
+    "abcrown_result": "timeout",
+    "abcrown_time_s": 33.87997817993164,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "Verifying properties:\n\n    result: \u001b[93m?\u001b[m - alpha-beta-CROWN timed out"
+ }
+]

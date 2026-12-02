@@ -1,0 +1,10 @@
+p11 verified   327.4s  8 queries  min IBP lb 0.11422061920166016  patched True  go to the yellow room only through the blue room
+p12 verified   312.1s  6 queries  min IBP lb 0.08012580871582031  patched True  go to the green room but avoid using the blue room
+p13 verified   518.0s  9 queries  min IBP lb 1.0520610809326172  patched True  go through the yellow or red room and enter the green r
+p14 verified   196.2s  5 queries  min IBP lb 2.9429492950439453  patched True  i want you to go into the green room
+p15 verified   360.3s  8 queries  min IBP lb 0.1642913818359375  patched True  go to the green room by first entering the yellow room
+p16 verified   373.5s  6 queries  min IBP lb 0.8886051177978516  patched True  do not take the red room to reach the blue room
+p17 verified   544.6s  9 queries  min IBP lb 0.41306400299072266  patched True  pass thru either the green or yellow box to get to the 
+p18 verified   358.0s  6 queries  min IBP lb 1.1246013641357422  patched True  go to the green room avoiding the red room
+p19 verified   410.4s  6 queries  min IBP lb 0.8886079788208008  patched True  get to the blue area by avoiding the red room
+9/9 verified; wrote runs/vehicle/verify/sem_results_b.json

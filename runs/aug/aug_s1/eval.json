@@ -1,0 +1,6 @@
+{
+  "model": "runs/aug/aug_s1/model.pt",
+  "accuracy_constrained": 0.86,
+  "ibp_certified_test": 0.007272727286273783,
+  "pgd_robust_test": 0.02181818181818182
+}

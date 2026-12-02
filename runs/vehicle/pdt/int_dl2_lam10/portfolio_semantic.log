@@ -1,0 +1,61 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+mini clean-up: 20 problems, method CROWN, device cuda
+INFO     16:12:07     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small "HTTP/1.1 200 OK"
+INFO     16:12:07     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO     16:12:07     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[1/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 35s)  go up through the yellow room into the blue room
+[2/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 20s)  proceed to blue area while avoiding the yellow area
+[3/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 34s)  go via green color path to reach yellow room
+[4/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 40s)  move the robot to the small yellow or green room and then to
+[5/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 40s)  go through the yellow or red room and enter the green room
+[6/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 41s)  move the robot through the yellow or red small room and then
+[7/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 21s)  go through the room that is not red to get to the blue room
+[8/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 34s)  move into the green room while being sure to pass through on
+[9/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 45s)  go to red room go to green room
+[10/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 44s)  go through the yellow room or the red room to get to the gre
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/109, inputs=[/108], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/114, inputs=[/105], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/117, inputs=[/116, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/113, inputs=[/112], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/186, inputs=[/185], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/191, inputs=[/182], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/194, inputs=[/193, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/190, inputs=[/189], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/331, inputs=[/330], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundTranspose(name=/398, inputs=[/397], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/348, inputs=[/284, /347], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundTranspose(name=/403, inputs=[/394], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/406, inputs=[/405, /3], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundTranspose(name=/402, inputs=[/401], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/460, inputs=[/459], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1024x1024 for node BoundTranspose(name=/465, inputs=[/438], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/bound_general.py:1020: UserWarning: Creating an identity matrix with size 1664x1664 for node BoundTranspose(name=/464, inputs=[/463], perturbed=True). This may indicate poor performance for bound computation. If you see this message on a small network please submit a bug report.
+  sparse_C = self.get_sparse_C(node, ref_intermediate)
+[11/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 63s)  travel through the red square room to the large green rectan
+[12/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 23s)  go to the green room but avoid going through the yellow room
+[13/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 24s)  pass through any room that is not red to reach the blue room
+[14/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 45s)  walk pass the blue room into the red room
+[15/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 55s)  move through the green or yellow rooms and enter the red roo
+[16/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 44s)  go through red to green room
+[17/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 42s)  go to blue room by using green or yellow rooms first
+[18/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 21s)  avoid the red room when proceeding to the green room
+[19/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 42s)  go to the red room keep going and stop when you reach the gr
+[20/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 28s)  go into the blue room and then go into the green room
+wrote runs/vehicle/pdt/int_dl2_lam10/portfolio_semantic.json

@@ -1,0 +1,21 @@
+# alpha-beta-CROWN configuration for small boxes on normally trained models: CROWN with the decomposed softmax
+# relaxation (auto_LiRPA softmax "complex", exp -> sum -> reciprocal), as `scripts/e1_bounds.py --configs complex:CROWN`.
+# No branch and bound (alpha-CROWN gives NaN on these models).
+general:
+  device: cuda
+  conv_mode: matrix
+  complete_verifier: skip
+model:
+  bound_opts: "{'softmax': 'complex', 'exp': 'no-max-input', 'fixed_reducemax_index': True}"
+solver:
+  bound_prop_method: crown
+attack:
+  pgd_order: before
+bab:
+  branching:
+    input_split:
+      # Not used for splitting (complete_verifier: skip). Without it α,β-CROWN enables "nonlinear split" for the
+      # softmax/exp nodes, and when the bound is not positive build() calls precompute_A with the IBP upper bound
+      # tensor as A: "RuntimeError: Tensor.__contains__ only supports Tensor or scalar, but you passed in a <class 'str'>"
+      # (beta_CROWN_solver.py:745). With it, an unproved query ends as "timeout" (-> unknown) as it should.
+      enable: true

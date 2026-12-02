@@ -1,0 +1,757 @@
+{
+ "natural": "move to the blue room and move into the green room",
+ "n_enc": 12,
+ "eps": 0.001,
+ "runs": {
+  "encoder_grad": {
+   "status": "ok",
+   "peak_gb": 16.951256064,
+   "trace": [
+    {
+     "node": "/103",
+     "op": "BoundTranspose",
+     "peak_gb": 0.11692032,
+     "alloc_gb": 0.088454144
+    },
+    {
+     "node": "/111",
+     "op": "BoundTranspose",
+     "peak_gb": 0.175153152,
+     "alloc_gb": 0.146686976
+    },
+    {
+     "node": "/114/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.210819072,
+     "alloc_gb": 0.18624768
+    },
+    {
+     "node": "/114/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.210819072,
+     "alloc_gb": 0.201914368
+    },
+    {
+     "node": "/114/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.44333056,
+     "alloc_gb": 0.418776576
+    },
+    {
+     "node": "/114/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.44333056,
+     "alloc_gb": 0.436563968
+    },
+    {
+     "node": "/114/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.684637696,
+     "alloc_gb": 0.660083712
+    },
+    {
+     "node": "/110",
+     "op": "BoundTranspose",
+     "peak_gb": 0.757137408,
+     "alloc_gb": 0.728671232
+    },
+    {
+     "node": "/134",
+     "op": "BoundMatMul",
+     "peak_gb": 3.271880192,
+     "alloc_gb": 3.100581376
+    },
+    {
+     "node": "/179",
+     "op": "BoundTranspose",
+     "peak_gb": 4.531486208,
+     "alloc_gb": 4.445783552
+    },
+    {
+     "node": "/187",
+     "op": "BoundTranspose",
+     "peak_gb": 5.86897664,
+     "alloc_gb": 5.783273984
+    },
+    {
+     "node": "/190/split/4",
+     "op": "BoundSub",
+     "peak_gb": 6.349560832,
+     "alloc_gb": 6.31792896
+    },
+    {
+     "node": "/190/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 6.373357056,
+     "alloc_gb": 6.370702336
+    },
+    {
+     "node": "/190/split/5",
+     "op": "BoundExp",
+     "peak_gb": 7.10679552,
+     "alloc_gb": 7.075163648
+    },
+    {
+     "node": "/190/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 7.131713024,
+     "alloc_gb": 7.129058304
+    },
+    {
+     "node": "/190/mul",
+     "op": "BoundMul",
+     "peak_gb": 7.8719232,
+     "alloc_gb": 7.840291328
+    },
+    {
+     "node": "/186",
+     "op": "BoundTranspose",
+     "peak_gb": 9.26751488,
+     "alloc_gb": 9.181812224
+    },
+    {
+     "node": "/209",
+     "op": "BoundMatMul",
+     "peak_gb": 14.292651008,
+     "alloc_gb": 14.122269696
+    },
+    {
+     "node": "/217",
+     "op": "BoundAdd",
+     "peak_gb": 16.951256064,
+     "alloc_gb": 16.913531904
+    }
+   ]
+  },
+  "encoder_nograd": {
+   "status": "ok",
+   "peak_gb": 0.781868544,
+   "trace": [
+    {
+     "node": "/103",
+     "op": "BoundTranspose",
+     "peak_gb": 0.079159296,
+     "alloc_gb": 0.050680832
+    },
+    {
+     "node": "/111",
+     "op": "BoundTranspose",
+     "peak_gb": 0.079171584,
+     "alloc_gb": 0.05069312
+    },
+    {
+     "node": "/114/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.08594432,
+     "alloc_gb": 0.033593856
+    },
+    {
+     "node": "/114/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.08594432,
+     "alloc_gb": 0.021698048
+    },
+    {
+     "node": "/114/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.08594432,
+     "alloc_gb": 0.032843264
+    },
+    {
+     "node": "/114/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.08594432,
+     "alloc_gb": 0.021707776
+    },
+    {
+     "node": "/114/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.08594432,
+     "alloc_gb": 0.032498688
+    },
+    {
+     "node": "/110",
+     "op": "BoundTranspose",
+     "peak_gb": 0.08594432,
+     "alloc_gb": 0.050746368
+    },
+    {
+     "node": "/134",
+     "op": "BoundMatMul",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.080154624
+    },
+    {
+     "node": "/179",
+     "op": "BoundTranspose",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.061164032
+    },
+    {
+     "node": "/187",
+     "op": "BoundTranspose",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.06117632
+    },
+    {
+     "node": "/190/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.03390208
+    },
+    {
+     "node": "/190/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.022055424
+    },
+    {
+     "node": "/190/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.033921536
+    },
+    {
+     "node": "/190/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.022065152
+    },
+    {
+     "node": "/190/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.033936896
+    },
+    {
+     "node": "/186",
+     "op": "BoundTranspose",
+     "peak_gb": 0.435098624,
+     "alloc_gb": 0.062146048
+    },
+    {
+     "node": "/209",
+     "op": "BoundMatMul",
+     "peak_gb": 0.456876544,
+     "alloc_gb": 0.088539648
+    },
+    {
+     "node": "/217",
+     "op": "BoundAdd",
+     "peak_gb": 0.781868544,
+     "alloc_gb": 0.738750976
+    }
+   ]
+  },
+  "step_grad": {
+   "status": "oom",
+   "peak_gb": 22.351069184,
+   "trace": [
+    {
+     "node": "/106",
+     "op": "BoundTranspose",
+     "peak_gb": 0.107549184,
+     "alloc_gb": 0.079083008
+    },
+    {
+     "node": "/114",
+     "op": "BoundTranspose",
+     "peak_gb": 0.165782016,
+     "alloc_gb": 0.13731584
+    },
+    {
+     "node": "/117/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.202480128,
+     "alloc_gb": 0.1774336
+    },
+    {
+     "node": "/117/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.202480128,
+     "alloc_gb": 0.193100288
+    },
+    {
+     "node": "/117/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.434991616,
+     "alloc_gb": 0.410437632
+    },
+    {
+     "node": "/117/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.434991616,
+     "alloc_gb": 0.428470784
+    },
+    {
+     "node": "/117/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.676544512,
+     "alloc_gb": 0.651990528
+    },
+    {
+     "node": "/113",
+     "op": "BoundTranspose",
+     "peak_gb": 0.74812672,
+     "alloc_gb": 0.719660544
+    },
+    {
+     "node": "/137",
+     "op": "BoundMatMul",
+     "peak_gb": 3.263787008,
+     "alloc_gb": 3.09366784
+    },
+    {
+     "node": "/182",
+     "op": "BoundTranspose",
+     "peak_gb": 4.524048384,
+     "alloc_gb": 4.438345728
+    },
+    {
+     "node": "/190",
+     "op": "BoundTranspose",
+     "peak_gb": 5.858786304,
+     "alloc_gb": 5.773083648
+    },
+    {
+     "node": "/193/split/4",
+     "op": "BoundSub",
+     "peak_gb": 6.342876672,
+     "alloc_gb": 6.3112448
+    },
+    {
+     "node": "/193/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 6.365116416,
+     "alloc_gb": 6.362461696
+    },
+    {
+     "node": "/193/split/5",
+     "op": "BoundExp",
+     "peak_gb": 7.09789952,
+     "alloc_gb": 7.066267648
+    },
+    {
+     "node": "/193/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 7.124144128,
+     "alloc_gb": 7.121489408
+    },
+    {
+     "node": "/193/mul",
+     "op": "BoundMul",
+     "peak_gb": 7.8638464,
+     "alloc_gb": 7.832214528
+    },
+    {
+     "node": "/189",
+     "op": "BoundTranspose",
+     "peak_gb": 9.257275392,
+     "alloc_gb": 9.171572736
+    },
+    {
+     "node": "/212",
+     "op": "BoundMatMul",
+     "peak_gb": 14.282116608,
+     "alloc_gb": 14.111735296
+    },
+    {
+     "node": "/331/split/4",
+     "op": "BoundSub",
+     "peak_gb": 14.282116608,
+     "alloc_gb": 14.180792832
+    },
+    {
+     "node": "/331/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 14.282116608,
+     "alloc_gb": 14.187800576
+    },
+    {
+     "node": "/331/split/5",
+     "op": "BoundExp",
+     "peak_gb": 14.282116608,
+     "alloc_gb": 14.270027264
+    },
+    {
+     "node": "/331/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 14.282116608,
+     "alloc_gb": 14.277051904
+    },
+    {
+     "node": "/331/mul",
+     "op": "BoundMul",
+     "peak_gb": 14.361999872,
+     "alloc_gb": 14.359345152
+    },
+    {
+     "node": "/328",
+     "op": "BoundTranspose",
+     "peak_gb": 17.075337216,
+     "alloc_gb": 16.98963456
+    },
+    {
+     "node": "/350",
+     "op": "BoundMatMul",
+     "peak_gb": 17.456447488,
+     "alloc_gb": 17.442184192
+    },
+    {
+     "node": "/391",
+     "op": "BoundTranspose",
+     "peak_gb": 17.67475456,
+     "alloc_gb": 17.6676352
+    },
+    {
+     "node": "/399",
+     "op": "BoundTranspose",
+     "peak_gb": 17.903942144,
+     "alloc_gb": 17.896822784
+    },
+    {
+     "node": "/402/split/4",
+     "op": "BoundSub",
+     "peak_gb": 17.903942144,
+     "alloc_gb": 17.903732224
+    },
+    {
+     "node": "/402/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 17.911430144,
+     "alloc_gb": 17.911230976
+    },
+    {
+     "node": "/402/split/5",
+     "op": "BoundExp",
+     "peak_gb": 17.918927872,
+     "alloc_gb": 17.918728704
+    },
+    {
+     "node": "/402/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 17.926434816,
+     "alloc_gb": 17.926235648
+    },
+    {
+     "node": "/402/mul",
+     "op": "BoundMul",
+     "peak_gb": 17.933945856,
+     "alloc_gb": 17.933746688
+    },
+    {
+     "node": "/398",
+     "op": "BoundTranspose",
+     "peak_gb": 18.170625024,
+     "alloc_gb": 18.163505664
+    },
+    {
+     "node": "/434",
+     "op": "BoundTranspose",
+     "peak_gb": 18.40184064,
+     "alloc_gb": 18.39472128
+    },
+    {
+     "node": "/460",
+     "op": "BoundTranspose",
+     "peak_gb": 21.108509696,
+     "alloc_gb": 21.02280704
+    },
+    {
+     "node": "/462/split/4",
+     "op": "BoundSub",
+     "peak_gb": 21.108509696,
+     "alloc_gb": 21.094506496
+    },
+    {
+     "node": "/462/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 21.108509696,
+     "alloc_gb": 21.102037504
+    },
+    {
+     "node": "/462/split/5",
+     "op": "BoundExp",
+     "peak_gb": 21.192241664,
+     "alloc_gb": 21.189586944
+    },
+    {
+     "node": "/462/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 21.197334016,
+     "alloc_gb": 21.197134848
+    },
+    {
+     "node": "/462/mul",
+     "op": "BoundMul",
+     "peak_gb": 21.287405056,
+     "alloc_gb": 21.284750336
+    }
+   ]
+  },
+  "step_nograd": {
+   "status": "ok",
+   "peak_gb": 0.448029696,
+   "trace": [
+    {
+     "node": "/106",
+     "op": "BoundTranspose",
+     "peak_gb": 0.06978816,
+     "alloc_gb": 0.041309696
+    },
+    {
+     "node": "/114",
+     "op": "BoundTranspose",
+     "peak_gb": 0.069800448,
+     "alloc_gb": 0.041321984
+    },
+    {
+     "node": "/117/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.075475456,
+     "alloc_gb": 0.023862272
+    },
+    {
+     "node": "/117/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.075475456,
+     "alloc_gb": 0.012326912
+    },
+    {
+     "node": "/117/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.075679232,
+     "alloc_gb": 0.02311168
+    },
+    {
+     "node": "/117/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.075679232,
+     "alloc_gb": 0.01233664
+    },
+    {
+     "node": "/117/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.075679232,
+     "alloc_gb": 0.023635456
+    },
+    {
+     "node": "/113",
+     "op": "BoundTranspose",
+     "peak_gb": 0.075679232,
+     "alloc_gb": 0.041375232
+    },
+    {
+     "node": "/137",
+     "op": "BoundMatMul",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.070783488
+    },
+    {
+     "node": "/182",
+     "op": "BoundTranspose",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.051792896
+    },
+    {
+     "node": "/190",
+     "op": "BoundTranspose",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.052722688
+    },
+    {
+     "node": "/193/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.025300992
+    },
+    {
+     "node": "/193/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.012684288
+    },
+    {
+     "node": "/193/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.0245504
+    },
+    {
+     "node": "/193/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.012694016
+    },
+    {
+     "node": "/193/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.02456576
+    },
+    {
+     "node": "/189",
+     "op": "BoundTranspose",
+     "peak_gb": 0.425727488,
+     "alloc_gb": 0.051857408
+    },
+    {
+     "node": "/212",
+     "op": "BoundMatMul",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.07838208
+    },
+    {
+     "node": "/331/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.012996096
+    },
+    {
+     "node": "/331/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.012023296
+    },
+    {
+     "node": "/331/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.013001728
+    },
+    {
+     "node": "/331/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.012028928
+    },
+    {
+     "node": "/331/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.013008896
+    },
+    {
+     "node": "/328",
+     "op": "BoundTranspose",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.05520896
+    },
+    {
+     "node": "/350",
+     "op": "BoundMatMul",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.01811968
+    },
+    {
+     "node": "/391",
+     "op": "BoundTranspose",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.015238144
+    },
+    {
+     "node": "/399",
+     "op": "BoundTranspose",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.015239168
+    },
+    {
+     "node": "/402/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.01206528
+    },
+    {
+     "node": "/402/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.012069888
+    },
+    {
+     "node": "/402/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.012070912
+    },
+    {
+     "node": "/402/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.01207552
+    },
+    {
+     "node": "/402/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.01207808
+    },
+    {
+     "node": "/398",
+     "op": "BoundTranspose",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.015254016
+    },
+    {
+     "node": "/434",
+     "op": "BoundTranspose",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.015391744
+    },
+    {
+     "node": "/460",
+     "op": "BoundTranspose",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.055245824
+    },
+    {
+     "node": "/462/split/4",
+     "op": "BoundSub",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.013257728
+    },
+    {
+     "node": "/462/split/6",
+     "op": "BoundReduceSum",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.01210368
+    },
+    {
+     "node": "/462/split/5",
+     "op": "BoundExp",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.01326336
+    },
+    {
+     "node": "/462/reciprocal",
+     "op": "BoundReciprocal",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.012109312
+    },
+    {
+     "node": "/462/mul",
+     "op": "BoundMul",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.013270016
+    },
+    {
+     "node": "/459",
+     "op": "BoundTranspose",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.055271424
+    },
+    {
+     "node": "/481",
+     "op": "BoundMatMul",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.018976256
+    },
+    {
+     "node": "/497",
+     "op": "BoundMatMul",
+     "peak_gb": 0.448029696,
+     "alloc_gb": 0.01233664
+    }
+   ]
+  }
+ }
+}

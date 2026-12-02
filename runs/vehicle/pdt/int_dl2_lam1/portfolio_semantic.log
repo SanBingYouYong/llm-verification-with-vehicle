@@ -1,0 +1,27 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+mini clean-up: 20 problems, method CROWN, device cuda
+INFO     15:03:28     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small "HTTP/1.1 200 OK"
+INFO     15:03:28     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO     15:03:28     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[1/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 18s)  avoiding the red rectangle travel to the blue area
+[2/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 30s)  go through the blue room into the green room
+[3/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 25s)  move to the blue room and move into the green room
+[4/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 32s)  go to the red room and get behind the chair and push it to t
+[5/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 16s)  go to the green room avoiding the yellow room
+[6/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 27s)  pass through the yellow room to the blue room
+[7/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 24s)  go to the green room but do not take the red room to get the
+[8/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 51s)  go to yellow room and then green room
+[9/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 29s)  enter the blue room without going through the green room
+[10/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 57s)  travel through the red square room to the large green rectan
+[11/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 55s)  move to pink room and get object and move to green room
+[12/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 28s)  don t go through the yellow room while going to the blue roo
+[13/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 29s)  the robot avoids the green room in going towards the blue ro
+[14/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 49s)  go through blue to get to green
+[15/20] certified eps 1.00e+00  attack eps None  (5 branching steps, 46s)  walk pass the yellow room into the green room
+[16/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 27s)  go to the blue room without going through the green room
+[17/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 27s)  go to the blue area by avoiding green area
+[18/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 55s)  move to the red room move the chair to the blue room
+[19/20] certified eps 1.00e+00  attack eps None  (6 branching steps, 55s)  follow the red room to the blue room
+[20/20] certified eps 1.00e+00  attack eps None  (3 branching steps, 25s)  go into the yellow room without going through the red room
+wrote runs/vehicle/pdt/int_dl2_lam1/portfolio_semantic.json

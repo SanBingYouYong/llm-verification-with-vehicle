@@ -1,0 +1,6 @@
+{
+  "model": "runs/cert/clean-up_sem1.0_k0.25/model.pt",
+  "accuracy_constrained": 0.5381818181818182,
+  "ibp_certified_test": 0.5345454540035941,
+  "pgd_robust_test": 0.5381818181818182
+}

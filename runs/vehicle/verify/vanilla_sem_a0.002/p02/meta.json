@@ -1,0 +1,17 @@
+{
+ "problem": 2,
+ "natural": "robot c move to the yellow room and then move to the green room",
+ "canonical": "finally ( and (  go to the yellow room , finally ( go to the green room )  )  )",
+ "n_enc": 16,
+ "d_model": 128,
+ "T": 25,
+ "V": 196,
+ "region": "semantic",
+ "scale": 0.002,
+ "n_branching": 5,
+ "n_competitor_pairs": 8,
+ "box_width_max": 0.010772705078125,
+ "onnx_vs_torch_max_abs": 1.9073486328125e-05,
+ "model_path": "runs/tiny/clean-up_novar/model.pt",
+ "problems_pt": "runs/e1/problems/novar_clean-up.pt"
+}

@@ -1,0 +1,22 @@
+mini clean-up: 20 problems, method CROWN, device cuda
+[1/20] certified eps 5.88e-04  attack eps None  (5 branching steps, 75s)  move into the green room while being sure to pass through on
+[2/20] certified eps 5.45e-04  attack eps None  (5 branching steps, 59s)  go into the yellow room and enter the green room
+[3/20] certified eps 5.80e-04  attack eps None  (5 branching steps, 66s)  the robot moves through the blue room to get to the green ro
+[4/20] certified eps 2.97e-02  attack eps None  (3 branching steps, 43s)  avoiding the red rectangle travel to the blue area
+[5/20] certified eps 5.45e-04  attack eps None  (5 branching steps, 67s)  robot c move to the yellow room and then move to the green r
+[6/20] certified eps 5.59e-04  attack eps None  (6 branching steps, 65s)  go through either a red or yellow room to enter the green ro
+[7/20] certified eps 5.45e-04  attack eps None  (5 branching steps, 60s)  go to the green room only through the yellow room
+[8/20] certified eps 6.53e-03  attack eps None  (3 branching steps, 27s)  go to the green room but avoid the red room
+[9/20] certified eps 8.54e-03  attack eps None  (3 branching steps, 39s)  go to the green room but do not go to yellow
+[10/20] certified eps 1.25e-02  attack eps None  (3 branching steps, 36s)  get to the green area by avoiding the yellow room
+[11/20] certified eps 2.62e-04  attack eps None  (6 branching steps, 65s)  go through red room to green room
+[12/20] certified eps 5.17e-04  attack eps None  (5 branching steps, 54s)  go to the yellow room only through the blue room
+[13/20] certified eps 4.45e-03  attack eps None  (3 branching steps, 46s)  go to the green room but avoid using the blue room
+[14/20] certified eps 5.59e-04  attack eps None  (6 branching steps, 60s)  go through the yellow or red room and enter the green room
+[15/20] certified eps 7.22e-03  attack eps None  (3 branching steps, 41s)  i want you to go into the green room
+[16/20] certified eps 5.45e-04  attack eps None  (5 branching steps, 61s)  go to the green room by first entering the yellow room
+[17/20] certified eps 4.03e-03  attack eps None  (3 branching steps, 43s)  do not take the red room to reach the blue room
+[18/20] certified eps 1.54e-02  attack eps None  (6 branching steps, 103s)  pass thru either the green or yellow box to get to the blue 
+[19/20] certified eps 6.53e-03  attack eps None  (3 branching steps, 29s)  go to the green room avoiding the red room
+[20/20] certified eps 4.74e-03  attack eps None  (3 branching steps, 45s)  get to the blue area by avoiding the red room
+wrote runs/cert/clean-up_sem1.0_k0.25/portfolio_eps.json

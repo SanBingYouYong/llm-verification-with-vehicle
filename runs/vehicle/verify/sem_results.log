@@ -1,0 +1,10 @@
+p00 verified   293.0s  8 queries  min IBP lb 0.2036428451538086  patched True  move into the green room while being sure to pass throu
+p01 verified   363.6s  8 queries  min IBP lb 0.1642913818359375  patched True  go into the yellow room and enter the green room
+p02 verified   316.7s  8 queries  min IBP lb 0.26067447662353516  patched True  the robot moves through the blue room to get to the gre
+p03 verified   312.9s  6 queries  min IBP lb 0.8885774612426758  patched True  avoiding the red rectangle travel to the blue area
+p04 verified   318.1s  8 queries  min IBP lb 0.1642904281616211  patched True  robot c move to the yellow room and then move to the gr
+p05 verified   568.6s  9 queries  min IBP lb 1.0520610809326172  patched True  go through either a red or yellow room to enter the gre
+p06 verified   385.0s  8 queries  min IBP lb 0.1642913818359375  patched True  go to the green room only through the yellow room
+p07 verified   361.8s  6 queries  min IBP lb 1.1246013641357422  patched True  go to the green room but avoid the red room
+p08 verified   378.0s  6 queries  min IBP lb 0.6848697662353516  patched True  go to the green room but do not go to yellow
+p09 verified   346.2s  6 queries  min IBP lb 0.6848735809326172  patched True  get to the green area by avoiding the yellow room

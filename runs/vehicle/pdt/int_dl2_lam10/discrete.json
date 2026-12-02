@@ -1,0 +1,129 @@
+{
+  "domain": "clean-up",
+  "model": "runs/vehicle/pdt/int_dl2_lam10/model.pt",
+  "rows": [
+    {
+      "natural": "go up through the yellow room into the blue room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "proceed to blue area while avoiding the yellow area",
+      "n_combos": 3,
+      "n_correct": 3,
+      "n_varying": 1
+    },
+    {
+      "natural": "go via green color path to reach yellow room",
+      "n_combos": 48,
+      "n_correct": 48,
+      "n_varying": 4
+    },
+    {
+      "natural": "move the robot to the small yellow or green room and then to the large blue room",
+      "n_combos": 36,
+      "n_correct": 36,
+      "n_varying": 3
+    },
+    {
+      "natural": "go through the yellow or red room and enter the green room",
+      "n_combos": 16,
+      "n_correct": 16,
+      "n_varying": 3
+    },
+    {
+      "natural": "move the robot through the yellow or red small room and then to the large blue room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go through the room that is not red to get to the blue room",
+      "n_combos": 72,
+      "n_correct": 72,
+      "n_varying": 4
+    },
+    {
+      "natural": "move into the green room while being sure to pass through only the blue room",
+      "n_combos": 72,
+      "n_correct": 72,
+      "n_varying": 4
+    },
+    {
+      "natural": "go to red room go to green room",
+      "n_combos": 144,
+      "n_correct": 144,
+      "n_varying": 4
+    },
+    {
+      "natural": "go through the yellow room or the red room to get to the green room",
+      "n_combos": 72,
+      "n_correct": 72,
+      "n_varying": 4
+    },
+    {
+      "natural": "travel through the red square room to the large green rectangular room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go to the green room but avoid going through the yellow room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "pass through any room that is not red to reach the blue room",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 3
+    },
+    {
+      "natural": "walk pass the blue room into the red room",
+      "n_combos": 3,
+      "n_correct": 3,
+      "n_varying": 1
+    },
+    {
+      "natural": "move through the green or yellow rooms and enter the red room",
+      "n_combos": 16,
+      "n_correct": 16,
+      "n_varying": 3
+    },
+    {
+      "natural": "go through red to green room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go to blue room by using green or yellow rooms first",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 2
+    },
+    {
+      "natural": "avoid the red room when proceeding to the green room",
+      "n_combos": 3,
+      "n_correct": 3,
+      "n_varying": 1
+    },
+    {
+      "natural": "go to the red room keep going and stop when you reach the green room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go into the blue room and then go into the green room",
+      "n_combos": 144,
+      "n_correct": 144,
+      "n_varying": 4
+    }
+  ],
+  "all_correct": 20,
+  "n": 20,
+  "paraphrase_accuracy": 1.0
+}

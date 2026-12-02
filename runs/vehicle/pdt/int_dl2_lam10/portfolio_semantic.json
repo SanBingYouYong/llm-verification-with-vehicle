@@ -1,0 +1,1172 @@
+{
+  "kind": "mini",
+  "domain": "clean-up",
+  "model_path": "runs/vehicle/pdt/int_dl2_lam10/model.pt",
+  "method": "CROWN",
+  "softmax": "complex",
+  "configs": "complex:CROWN,lse:IBP",
+  "accuracy_constrained": 0.6254545454545455,
+  "results": [
+    {
+      "region": "semantic",
+      "natural": "go up through the yellow room into the blue room",
+      "canonical": "finally ( and (  go to the yellow room , finally ( go to the blue room )  )  )",
+      "n_cmd_tokens": 10,
+      "n_steps": 25,
+      "n_branching": 5,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.0079567432403564,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.216660976409912,
+          "peak_gb": 0.017759744
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 2.642129898071289,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.976369857788086,
+          "peak_gb": 0.017837056
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.6288914680480957,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.678401947021484,
+          "peak_gb": 0.018080256
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 0.9763990640640259,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.751249074935913,
+          "peak_gb": 0.0183424
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 2.013397216796875,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.739917755126953,
+          "peak_gb": 0.019180544
+        }
+      ],
+      "time_s": 34.77614617347717
+    },
+    {
+      "region": "semantic",
+      "natural": "proceed to blue area while avoiding the yellow area",
+      "canonical": "and ( finally ( go to the blue room ) , globally ( not ( go to the yellow room ) ) )",
+      "n_cmd_tokens": 10,
+      "n_steps": 29,
+      "n_branching": 3,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.0476363897323608,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.683709144592285,
+          "peak_gb": 0.017759744
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 1.182762622833252,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.652075290679932,
+          "peak_gb": 0.0183424
+        },
+        {
+          "t": 20,
+          "n_competitors": 2,
+          "clean_margin": 1.5511442422866821,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.68843150138855,
+          "peak_gb": 0.01956352
+        }
+      ],
+      "time_s": 20.088502168655396
+    },
+    {
+      "region": "semantic",
+      "natural": "go via green color path to reach yellow room",
+      "canonical": "finally ( and (  go to the green room , finally ( go to the yellow room )  )  )",
+      "n_cmd_tokens": 9,
+      "n_steps": 25,
+      "n_branching": 5,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.0015640258789062,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.631781101226807,
+          "peak_gb": 0.017684992
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 2.8021509647369385,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.930779695510864,
+          "peak_gb": 0.017762816
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.239635944366455,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.752376079559326,
+          "peak_gb": 0.018006016
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 1.2726595401763916,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.81873631477356,
+          "peak_gb": 0.01826816
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 2.579134702682495,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.850440263748169,
+          "peak_gb": 0.019106304
+        }
+      ],
+      "time_s": 34.062002182006836
+    },
+    {
+      "region": "semantic",
+      "natural": "move the robot to the small yellow or green room and then to the large blue room",
+      "canonical": "finally ( and ( or ( go to the green room , go to the yellow room ) , finally ( go to the blue room ) ) )",
+      "n_cmd_tokens": 17,
+      "n_steps": 36,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.025877594947815,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.700058221817017,
+          "peak_gb": 0.01837824
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 8.566564559936523,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.566134452819824,
+          "peak_gb": 0.018458624
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 3.961500644683838,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.930989027023315,
+          "peak_gb": 0.018702336
+        },
+        {
+          "t": 9,
+          "n_competitors": 3,
+          "clean_margin": 0.9584043025970459,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.743607521057129,
+          "peak_gb": 0.019163136
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 2.380152940750122,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.5233705043792725,
+          "peak_gb": 0.019824128
+        },
+        {
+          "t": 27,
+          "n_competitors": 1,
+          "clean_margin": 3.6147091388702393,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.790014982223511,
+          "peak_gb": 0.020931584
+        }
+      ],
+      "time_s": 40.339396238327026
+    },
+    {
+      "region": "semantic",
+      "natural": "go through the yellow or red room and enter the green room",
+      "canonical": "finally ( and ( or ( go to the red room , go to the yellow room ) , finally ( go to the green room ) ) )",
+      "n_cmd_tokens": 12,
+      "n_steps": 36,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.0024285316467285,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.55191707611084,
+          "peak_gb": 0.017935872
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 6.012565612792969,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.833945035934448,
+          "peak_gb": 0.01801216
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.3199522495269775,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.824496507644653,
+          "peak_gb": 0.018262528
+        },
+        {
+          "t": 9,
+          "n_competitors": 3,
+          "clean_margin": 1.5667328834533691,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.649791479110718,
+          "peak_gb": 0.01871616
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 2.608170747756958,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.351726531982422,
+          "peak_gb": 0.019362816
+        },
+        {
+          "t": 27,
+          "n_competitors": 1,
+          "clean_margin": 1.2134023904800415,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.801134347915649,
+          "peak_gb": 0.020463104
+        }
+      ],
+      "time_s": 40.08763885498047
+    },
+    {
+      "region": "semantic",
+      "natural": "move the robot through the yellow or red small room and then to the large blue room",
+      "canonical": "finally ( and ( or ( go to the red room , go to the yellow room ) , finally ( go to the blue room ) ) )",
+      "n_cmd_tokens": 17,
+      "n_steps": 36,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.0067453384399414,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.929972887039185,
+          "peak_gb": 0.01837824
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 6.338436126708984,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.6507182121276855,
+          "peak_gb": 0.018458624
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.241490602493286,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.873622179031372,
+          "peak_gb": 0.018702336
+        },
+        {
+          "t": 9,
+          "n_competitors": 3,
+          "clean_margin": 1.2888526916503906,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.797682523727417,
+          "peak_gb": 0.019163136
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 1.282509684562683,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.817795753479004,
+          "peak_gb": 0.019824128
+        },
+        {
+          "t": 27,
+          "n_competitors": 1,
+          "clean_margin": 6.6436662673950195,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.769819974899292,
+          "peak_gb": 0.020931584
+        }
+      ],
+      "time_s": 40.93820858001709
+    },
+    {
+      "region": "semantic",
+      "natural": "go through the room that is not red to get to the blue room",
+      "canonical": "and ( finally ( go to the blue room ) , globally ( not ( go to the red room ) ) )",
+      "n_cmd_tokens": 14,
+      "n_steps": 29,
+      "n_branching": 3,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.6907509565353394,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.4691455364227295,
+          "peak_gb": 0.018112
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 0.9339691400527954,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.00286078453064,
+          "peak_gb": 0.018699776
+        },
+        {
+          "t": 20,
+          "n_competitors": 2,
+          "clean_margin": 2.2740817070007324,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.007850408554077,
+          "peak_gb": 0.019928064
+        }
+      ],
+      "time_s": 20.531127452850342
+    },
+    {
+      "region": "semantic",
+      "natural": "move into the green room while being sure to pass through only the blue room",
+      "canonical": "finally ( and (  go to the blue room , finally ( go to the green room )  )  )",
+      "n_cmd_tokens": 15,
+      "n_steps": 25,
+      "n_branching": 5,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 0.9999993443489075,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.1471922397613525,
+          "peak_gb": 0.018186752
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 2.9497671127319336,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.673881769180298,
+          "peak_gb": 0.018261504
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 3.027211904525757,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.931679964065552,
+          "peak_gb": 0.018511872
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 0.9936546683311462,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.931318283081055,
+          "peak_gb": 0.018774016
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 2.8761298656463623,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.4901440143585205,
+          "peak_gb": 0.019626496
+        }
+      ],
+      "time_s": 34.258254289627075
+    },
+    {
+      "region": "semantic",
+      "natural": "go to red room go to green room",
+      "canonical": "finally ( and (  go to the red room , finally ( go to the green room )  )  )",
+      "n_cmd_tokens": 8,
+      "n_steps": 25,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.000813364982605,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.344641447067261,
+          "peak_gb": 0.017596928
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 3.995405673980713,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.334885358810425,
+          "peak_gb": 0.017675264
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.238377094268799,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.587159633636475,
+          "peak_gb": 0.017918464
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 1.074975848197937,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.336498737335205,
+          "peak_gb": 0.018180608
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 4.2796807289123535,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.533615589141846,
+          "peak_gb": 0.019011584
+        },
+        {
+          "t": 18,
+          "n_competitors": 1,
+          "clean_margin": 1.0178786516189575,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.271233320236206,
+          "peak_gb": 0.019200512
+        }
+      ],
+      "time_s": 44.53622794151306
+    },
+    {
+      "region": "semantic",
+      "natural": "go through the yellow room or the red room to get to the green room",
+      "canonical": "finally ( and ( or ( go to the red room , go to the yellow room ) , finally ( go to the green room ) ) )",
+      "n_cmd_tokens": 15,
+      "n_steps": 36,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.0067530870437622,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.773698806762695,
+          "peak_gb": 0.018186752
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 6.055585861206055,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.534895896911621,
+          "peak_gb": 0.018261504
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.3971304893493652,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.486248970031738,
+          "peak_gb": 0.018511872
+        },
+        {
+          "t": 9,
+          "n_competitors": 3,
+          "clean_margin": 1.6685322523117065,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.409040451049805,
+          "peak_gb": 0.018965504
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 2.494910955429077,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.436080455780029,
+          "peak_gb": 0.019626496
+        },
+        {
+          "t": 27,
+          "n_competitors": 1,
+          "clean_margin": 1.2472128868103027,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.204532623291016,
+          "peak_gb": 0.020726784
+        }
+      ],
+      "time_s": 43.93673372268677
+    },
+    {
+      "region": "semantic",
+      "natural": "travel through the red square room to the large green rectangular room",
+      "canonical": "finally ( and (  go to the red room , finally ( go to the green room )  )  )",
+      "n_cmd_tokens": 12,
+      "n_steps": 25,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.01084303855896,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.277978897094727,
+          "peak_gb": 0.017935872
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 5.274175643920898,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.180425643920898,
+          "peak_gb": 0.01801216
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 1.3977067470550537,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.4610865116119385,
+          "peak_gb": 0.018262528
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 0.0021561384201049805,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 25.5407235622406,
+          "peak_gb": 0.555977216
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 5.384342670440674,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.802776336669922,
+          "peak_gb": 0.019364864
+        },
+        {
+          "t": 18,
+          "n_competitors": 1,
+          "clean_margin": 1.2275294065475464,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.876363754272461,
+          "peak_gb": 0.019553792
+        }
+      ],
+      "time_s": 63.255534648895264
+    },
+    {
+      "region": "semantic",
+      "natural": "go to the green room but avoid going through the yellow room",
+      "canonical": "and ( finally ( go to the green room ) , globally ( not ( go to the yellow room ) ) )",
+      "n_cmd_tokens": 12,
+      "n_steps": 29,
+      "n_branching": 3,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 2.2282323837280273,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.908274173736572,
+          "peak_gb": 0.01793792
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 1.9567010402679443,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.8310136795043945,
+          "peak_gb": 0.01852672
+        },
+        {
+          "t": 20,
+          "n_competitors": 2,
+          "clean_margin": 2.791041135787964,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.680416107177734,
+          "peak_gb": 0.01974784
+        }
+      ],
+      "time_s": 23.459414958953857
+    },
+    {
+      "region": "semantic",
+      "natural": "pass through any room that is not red to reach the blue room",
+      "canonical": "and ( finally ( go to the blue room ) , globally ( not ( go to the red room ) ) )",
+      "n_cmd_tokens": 13,
+      "n_steps": 29,
+      "n_branching": 3,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.6898964643478394,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.834240674972534,
+          "peak_gb": 0.018025984
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 0.9422680139541626,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.8633410930633545,
+          "peak_gb": 0.018614272
+        },
+        {
+          "t": 20,
+          "n_competitors": 2,
+          "clean_margin": 2.299995183944702,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.871851682662964,
+          "peak_gb": 0.01984256
+        }
+      ],
+      "time_s": 23.623698711395264
+    },
+    {
+      "region": "semantic",
+      "natural": "walk pass the blue room into the red room",
+      "canonical": "finally ( and (  go to the blue room , finally ( go to the red room )  )  )",
+      "n_cmd_tokens": 9,
+      "n_steps": 25,
+      "n_branching": 5,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.0015426874160767,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.575675010681152,
+          "peak_gb": 0.01768704
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 2.972116231918335,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 8.692461490631104,
+          "peak_gb": 0.017764864
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.9848361015319824,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 9.235667943954468,
+          "peak_gb": 0.018008064
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 1.0644564628601074,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 9.535788536071777,
+          "peak_gb": 0.018270208
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 3.8469016551971436,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 9.608381271362305,
+          "peak_gb": 0.019108352
+        }
+      ],
+      "time_s": 44.751161098480225
+    },
+    {
+      "region": "semantic",
+      "natural": "move through the green or yellow rooms and enter the red room",
+      "canonical": "finally ( and ( or ( go to the green room , go to the yellow room ) , finally ( go to the red room ) ) )",
+      "n_cmd_tokens": 12,
+      "n_steps": 36,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.000497579574585,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 9.376092910766602,
+          "peak_gb": 0.01793792
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 5.1901164054870605,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 9.339086771011353,
+          "peak_gb": 0.018014208
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 1.7826035022735596,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 9.156867265701294,
+          "peak_gb": 0.018264576
+        },
+        {
+          "t": 9,
+          "n_competitors": 3,
+          "clean_margin": 1.5521708726882935,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 9.009445905685425,
+          "peak_gb": 0.018718208
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 2.814006805419922,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 8.921744346618652,
+          "peak_gb": 0.019364864
+        },
+        {
+          "t": 27,
+          "n_competitors": 1,
+          "clean_margin": 2.0061745643615723,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 9.303867101669312,
+          "peak_gb": 0.020465152
+        }
+      ],
+      "time_s": 55.242125511169434
+    },
+    {
+      "region": "semantic",
+      "natural": "go through red to green room",
+      "canonical": "finally ( and (  go to the red room , finally ( go to the green room )  )  )",
+      "n_cmd_tokens": 6,
+      "n_steps": 25,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 0.9935765862464905,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 8.738081693649292,
+          "peak_gb": 0.01743616
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 3.1643991470336914,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.889793395996094,
+          "peak_gb": 0.01751552
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.911344528198242,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.865591526031494,
+          "peak_gb": 0.01775872
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 0.6480996608734131,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.929731369018555,
+          "peak_gb": 0.018013696
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 4.940492630004883,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.150946617126465,
+          "peak_gb": 0.018844672
+        },
+        {
+          "t": 18,
+          "n_competitors": 1,
+          "clean_margin": 0.781398594379425,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.19340968132019,
+          "peak_gb": 0.0190336
+        }
+      ],
+      "time_s": 43.86206793785095
+    },
+    {
+      "region": "semantic",
+      "natural": "go to blue room by using green or yellow rooms first",
+      "canonical": "finally ( and ( or ( go to the green room , go to the yellow room ) , finally ( go to the blue room ) ) )",
+      "n_cmd_tokens": 11,
+      "n_steps": 36,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.016676664352417,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.867706537246704,
+          "peak_gb": 0.017849856
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 10.119523048400879,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.162209749221802,
+          "peak_gb": 0.017926656
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 5.0406036376953125,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.163756370544434,
+          "peak_gb": 0.018169856
+        },
+        {
+          "t": 9,
+          "n_competitors": 3,
+          "clean_margin": 0.49107611179351807,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.994932413101196,
+          "peak_gb": 0.018623488
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 0.9260731935501099,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.048636198043823,
+          "peak_gb": 0.019277312
+        },
+        {
+          "t": 27,
+          "n_competitors": 1,
+          "clean_margin": 5.006017684936523,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.6249473094940186,
+          "peak_gb": 0.020370432
+        }
+      ],
+      "time_s": 41.94611167907715
+    },
+    {
+      "region": "semantic",
+      "natural": "avoid the red room when proceeding to the green room",
+      "canonical": "and ( finally ( go to the green room ) , globally ( not ( go to the red room ) ) )",
+      "n_cmd_tokens": 10,
+      "n_steps": 29,
+      "n_branching": 3,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 2.335728168487549,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.893354415893555,
+          "peak_gb": 0.017761792
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 0.7109297513961792,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.143385648727417,
+          "peak_gb": 0.018344448
+        },
+        {
+          "t": 20,
+          "n_competitors": 2,
+          "clean_margin": 2.476306438446045,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.167879104614258,
+          "peak_gb": 0.019565568
+        }
+      ],
+      "time_s": 21.24687647819519
+    },
+    {
+      "region": "semantic",
+      "natural": "go to the red room keep going and stop when you reach the green room",
+      "canonical": "finally ( and (  go to the red room , finally ( go to the green room )  )  )",
+      "n_cmd_tokens": 15,
+      "n_steps": 25,
+      "n_branching": 6,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 1.0016257762908936,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.855590343475342,
+          "peak_gb": 0.0181888
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 4.106900215148926,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.998885869979858,
+          "peak_gb": 0.018263552
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 2.1576390266418457,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.014479160308838,
+          "peak_gb": 0.01851392
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 1.1446465253829956,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 6.979883432388306,
+          "peak_gb": 0.018776064
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 4.191270351409912,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.163609266281128,
+          "peak_gb": 0.019628544
+        },
+        {
+          "t": 18,
+          "n_competitors": 1,
+          "clean_margin": 1.0314879417419434,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 7.232813358306885,
+          "peak_gb": 0.019817472
+        }
+      ],
+      "time_s": 42.34931802749634
+    },
+    {
+      "region": "semantic",
+      "natural": "go into the blue room and then go into the green room",
+      "canonical": "finally ( and (  go to the blue room , finally ( go to the green room )  )  )",
+      "n_cmd_tokens": 12,
+      "n_steps": 25,
+      "n_branching": 5,
+      "certified_eps": 1.0,
+      "attack_eps": null,
+      "steps": [
+        {
+          "t": 0,
+          "n_competitors": 1,
+          "clean_margin": 0.9999992847442627,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 5.908210515975952,
+          "peak_gb": 0.01793792
+        },
+        {
+          "t": 1,
+          "n_competitors": 1,
+          "clean_margin": 2.949765205383301,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 5.34442663192749,
+          "peak_gb": 0.018014208
+        },
+        {
+          "t": 4,
+          "n_competitors": 1,
+          "clean_margin": 3.0272133350372314,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 5.912560701370239,
+          "peak_gb": 0.018264576
+        },
+        {
+          "t": 7,
+          "n_competitors": 3,
+          "clean_margin": 0.9936569333076477,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 5.792498588562012,
+          "peak_gb": 0.01852672
+        },
+        {
+          "t": 16,
+          "n_competitors": 2,
+          "clean_margin": 2.8761281967163086,
+          "eps": 1.0,
+          "oom_probes": 0,
+          "time_s": 5.46706485748291,
+          "peak_gb": 0.019364864
+        }
+      ],
+      "time_s": 28.499456644058228
+    }
+  ],
+  "time_s": 741.8258628845215
+}

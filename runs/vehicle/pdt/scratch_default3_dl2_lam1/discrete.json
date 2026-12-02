@@ -1,0 +1,129 @@
+{
+  "domain": "clean-up",
+  "model": "runs/vehicle/pdt/scratch_default3_dl2_lam1/model.pt",
+  "rows": [
+    {
+      "natural": "go to red but not through blue",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "follow the path through the blue room to get to the yellow room",
+      "n_combos": 18,
+      "n_correct": 18,
+      "n_varying": 3
+    },
+    {
+      "natural": "robot c move to the yellow room and then move to the green room",
+      "n_combos": 144,
+      "n_correct": 144,
+      "n_varying": 4
+    },
+    {
+      "natural": "go to yellow area by avoiding green area",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 2
+    },
+    {
+      "natural": "enter the room through the door that is not red drive through the room and exit the other door to the green room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 4
+    },
+    {
+      "natural": "go throught the yellow room and then into the blue room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go to the blue room but do not enter the yellow room first",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "enter green room via yellow room",
+      "n_combos": 4,
+      "n_correct": 4,
+      "n_varying": 2
+    },
+    {
+      "natural": "go to the yellow room then the green room",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 2
+    },
+    {
+      "natural": "without stepping on red spaces move into the green room then stop once you enter it",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go through the red or the yellow room to get to the green room",
+      "n_combos": 72,
+      "n_correct": 72,
+      "n_varying": 4
+    },
+    {
+      "natural": "move to the blue room avoiding the yellow room",
+      "n_combos": 12,
+      "n_correct": 12,
+      "n_varying": 2
+    },
+    {
+      "natural": "the robot goes to the red to get to the green",
+      "n_combos": 27,
+      "n_correct": 27,
+      "n_varying": 3
+    },
+    {
+      "natural": "go to the blue room without going through the green room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "go through the red room and into the blue room",
+      "n_combos": 24,
+      "n_correct": 24,
+      "n_varying": 3
+    },
+    {
+      "natural": "enter the blue room without going through the green room",
+      "n_combos": 4,
+      "n_correct": 4,
+      "n_varying": 2
+    },
+    {
+      "natural": "follow the red room to the blue room",
+      "n_combos": 3,
+      "n_correct": 3,
+      "n_varying": 1
+    },
+    {
+      "natural": "avoid yellow rooms while going to the blue one",
+      "n_combos": 3,
+      "n_correct": 3,
+      "n_varying": 1
+    },
+    {
+      "natural": "go to the blue room but do not use the yellow room to get there",
+      "n_combos": 36,
+      "n_correct": 36,
+      "n_varying": 3
+    },
+    {
+      "natural": "go to the red room and then go to the yellow room",
+      "n_combos": 144,
+      "n_correct": 144,
+      "n_varying": 4
+    }
+  ],
+  "all_correct": 20,
+  "n": 20,
+  "paraphrase_accuracy": 1.0
+}

@@ -1,0 +1,17 @@
+{
+ "problem": 8,
+ "natural": "move to the pink room",
+ "canonical": "finally go to the red room",
+ "n_enc": 6,
+ "d_model": 128,
+ "T": 7,
+ "V": 196,
+ "region": "semantic",
+ "scale": 1.0,
+ "n_branching": 3,
+ "n_competitor_pairs": 5,
+ "box_width_max": 5.386295318603516,
+ "onnx_vs_torch_max_abs": 1.71661376953125e-05,
+ "model_path": "runs/tiny/clean-up_novar/model.pt",
+ "problems_pt": "runs/e1/problems/novar_clean-up.pt"
+}

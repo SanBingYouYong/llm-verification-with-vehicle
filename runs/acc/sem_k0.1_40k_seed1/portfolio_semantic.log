@@ -1,0 +1,26 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+mini clean-up: 20 problems, method CROWN, device cuda
+INFO     18:28:15     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small "HTTP/1.1 200 OK"
+INFO     18:28:15     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO     18:28:15     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[1/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 67s)  move to the blue room and move into the green room
+[2/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 72s)  go to the green room then go to the blue room
+[3/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 101s)  go to green or yellow room to blue room
+[4/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 93s)  walk through the blue room until you reach the red room
+[5/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 93s)  go towards the blue room through the yellow room
+[6/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 92s)  go throught the yellow room and then into the blue room
+[7/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 50s)  go to the green room but avoid the red room
+[8/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 103s)  go through the yellow or red room and enter the green room
+[9/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 86s)  go to the yellow room then the green room
+[10/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 87s)  go through the blue room to get to the red room
+[11/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 92s)  go to the red area through green area
+[12/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 79s)  enter the yellow room by way of the green room
+[13/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 66s)  go to the yellow room then to the green room
+[14/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 74s)  go through the red room and into the blue room
+[15/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 75s)  move through the red room to get to the blue room
+[16/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 58s)  push chair from red room to green room
+[17/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 23s)  go to the green room avoiding the yellow room
+[18/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 38s)  go to the red room and then go to the yellow room
+[19/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 36s)  move to the red room move the chair to the blue room
+wrote runs/acc/sem_k0.1_40k_seed1/portfolio_semantic.json

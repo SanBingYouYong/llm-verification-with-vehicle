@@ -1,0 +1,16 @@
+<repo>/.venv/bin/vehicle verify -s <repo>/vehicle/ltl_robust.vcl -n translator:runs/vehicle/verify/sem/p13/translator.onnx -d lower:runs/vehicle/verify/sem/p13/lower.idx -d upper:runs/vehicle/verify/sem/p13/upper.idx -d gold:runs/vehicle/verify/sem/p13/gold.idx -d competitor:runs/vehicle/verify/sem/p13/competitor.idx -p inputLength:13 -p outputLength:36 -v <workspace>/vehicle-abcrown/bin/vnnlib-abcrown -a --timeout 300 --config <repo>/vehicle/verify/abcrown_ibp_lse.yaml --no-sat-print
+
+  certified [......................................................] 0/9 queries
+  certified [======>...............................................] 1/9 queries
+  certified [============>.........................................] 2/9 queries
+  certified [==================>...................................] 3/9 queries
+  certified [========================>.............................] 4/9 queries
+  certified [==============================>.......................] 5/9 queries
+  certified [====================================>.................] 6/9 queries
+  certified [==========================================>...........] 7/9 queries
+  certified [================================================>.....] 8/9 queries
+  certified [======================================================] 9/9 queries
+Verifying properties:
+    result: [92m🗸[m - alpha-beta-CROWN proved no counterexample exists
+
+--- stderr ---

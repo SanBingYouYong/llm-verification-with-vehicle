@@ -1,0 +1,177 @@
+[
+ {
+  "problem": 0,
+  "natural": "move into the green room while being sure to pass through only the blue room",
+  "verdict": "falsified",
+  "wall_s": 109.28916883468628,
+  "n_queries": 1,
+  "region": "semantic",
+  "scale": 3.0,
+  "min_ibp_lower_bound": null,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem_x3/p00/abcrown_work/vnnlib-abcrown-znvk967q",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 2.94296265,
+    "abcrown_result": "sat",
+    "abcrown_time_s": 1.997549057006836,
+    "cex": true
+   }
+  ],
+  "vehicle_tail": "Verifying properties:\n\n    result: \u001b[91m\u2717\u001b[m - alpha-beta-CROWN found a counterexample",
+  "cex_decoding": [
+   10,
+   193,
+   17,
+   193,
+   3,
+   4,
+   5,
+   19,
+   7,
+   50,
+   194,
+   50,
+   9,
+   195,
+   193,
+   14,
+   193,
+   3,
+   4,
+   5,
+   6,
+   7,
+   50,
+   194,
+   50,
+   194,
+   50,
+   194,
+   1
+  ],
+  "cex_decodes_gold": false
+ },
+ {
+  "problem": 3,
+  "natural": "avoiding the red rectangle travel to the blue area",
+  "verdict": "error",
+  "wall_s": 170.75917077064514,
+  "n_queries": 1,
+  "region": "semantic",
+  "scale": 3.0,
+  "min_ibp_lower_bound": -1459667.25,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem_x3/p03/abcrown_work/vnnlib-abcrown-mgpfh2_f",
+    "patched": true,
+    "ibp_lower_bound": -1459667.25,
+    "pgd_margin": 1.63168526,
+    "abcrown_result": null,
+    "abcrown_time_s": null,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "which can be run using:\n\n  <workspace>/vehicle-abcrown/bin/vnnlib-abcrown ~/.vehicle/reproducers/4254292202707770937/certified-query1.txt --network translator=~/.vehicle/reproducers/4254292202707770937/translator.onnx"
+ },
+ {
+  "problem": 7,
+  "natural": "go to the green room but avoid the red room",
+  "verdict": "falsified",
+  "wall_s": 139.691654920578,
+  "n_queries": 1,
+  "region": "semantic",
+  "scale": 3.0,
+  "min_ibp_lower_bound": null,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem_x3/p07/abcrown_work/vnnlib-abcrown-plh5pv2p",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 4.78697872,
+    "abcrown_result": "sat",
+    "abcrown_time_s": 1.6792197227478027,
+    "cex": true
+   }
+  ],
+  "vehicle_tail": "Verifying properties:\n\n    result: \u001b[91m\u2717\u001b[m - alpha-beta-CROWN found a counterexample",
+  "cex_decoding": [
+   17,
+   193,
+   10,
+   193,
+   3,
+   4,
+   5,
+   19,
+   7,
+   50,
+   9,
+   17,
+   193,
+   3,
+   4,
+   5,
+   12,
+   7,
+   50,
+   194,
+   50,
+   194,
+   50,
+   194,
+   1
+  ],
+  "cex_decodes_gold": false
+ },
+ {
+  "problem": 10,
+  "natural": "go through red room to green room",
+  "verdict": "unknown",
+  "wall_s": 129.9125850200653,
+  "n_queries": 1,
+  "region": "semantic",
+  "scale": 3.0,
+  "min_ibp_lower_bound": -1885522.5,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem_x3/p10/abcrown_work/vnnlib-abcrown-87h20bud",
+    "patched": true,
+    "ibp_lower_bound": -1885522.5,
+    "pgd_margin": 2.64678764,
+    "abcrown_result": "timeout",
+    "abcrown_time_s": 23.249312162399292,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "Verifying properties:\n\n    result: \u001b[93m?\u001b[m - alpha-beta-CROWN timed out"
+ },
+ {
+  "problem": 14,
+  "natural": "i want you to go into the green room",
+  "verdict": "unknown",
+  "wall_s": 39.01667881011963,
+  "n_queries": 1,
+  "region": "semantic",
+  "scale": 3.0,
+  "min_ibp_lower_bound": -592147.0,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem_x3/p14/abcrown_work/vnnlib-abcrown-m4jzhdz4",
+    "patched": true,
+    "ibp_lower_bound": -592147.0,
+    "pgd_margin": 2.9429493,
+    "abcrown_result": "timeout",
+    "abcrown_time_s": 23.200089693069458,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "Verifying properties:\n\n    result: \u001b[93m?\u001b[m - alpha-beta-CROWN timed out"
+ }
+]

@@ -1,0 +1,177 @@
+{
+  "runs/tiny/clean-up_novar/model.pt": {
+    "accuracy": 0.9163636363636364,
+    "robust_accuracy": 0.5690909090909091,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1/model.pt": {
+    "accuracy": 0.6654545454545454,
+    "robust_accuracy": 0.6654545454545454,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/cert/clean-up_sem1.0_k0.25/model.pt": {
+    "accuracy": 0.5381818181818182,
+    "robust_accuracy": 0.5381818181818182,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.25_tie0.1/model.pt": {
+    "accuracy": 0.7618181818181818,
+    "robust_accuracy": 0.7618181818181818,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.25_tie1/model.pt": {
+    "accuracy": 0.7745454545454545,
+    "robust_accuracy": 0.7745454545454545,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_s0.5/model.pt": {
+    "accuracy": 0.7509090909090909,
+    "robust_accuracy": 0.7509090909090909,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_20k/model.pt": {
+    "accuracy": 0.7363636363636363,
+    "robust_accuracy": 0.7363636363636363,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_sabr0.3/model.pt": {
+    "accuracy": 0.7618181818181818,
+    "robust_accuracy": 0.7618181818181818,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_40k/model.pt": {
+    "accuracy": 0.7945454545454546,
+    "robust_accuracy": 0.7945454545454546,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_s0.5_20k/model.pt": {
+    "accuracy": 0.8527272727272728,
+    "robust_accuracy": 0.8527272727272728,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_20k_seed1/model.pt": {
+    "accuracy": 0.6236363636363637,
+    "robust_accuracy": 0.6236363636363637,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_20k_seed2/model.pt": {
+    "accuracy": 0.72,
+    "robust_accuracy": 0.72,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.25_20k/model.pt": {
+    "accuracy": 0.6472727272727272,
+    "robust_accuracy": 0.6472727272727272,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/eps0.005_k0.25_20k/model.pt": {
+    "accuracy": 0.610909090909091,
+    "robust_accuracy": 0.49454545454545457,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/cert/clean-up_eps0.005_k0.25/model.pt": {
+    "accuracy": 0.68,
+    "robust_accuracy": 0.5781818181818181,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_20k_detach/model.pt": {
+    "accuracy": 0.7236363636363636,
+    "robust_accuracy": 0.7236363636363636,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_20k_tie0.1/model.pt": {
+    "accuracy": 0.8036363636363636,
+    "robust_accuracy": 0.8036363636363636,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_40k_seed1/model.pt": {
+    "accuracy": 0.9036363636363637,
+    "robust_accuracy": 0.9036363636363637,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_40k_seed2/model.pt": {
+    "accuracy": 0.6945454545454546,
+    "robust_accuracy": 0.6945454545454546,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_40k_detach/model.pt": {
+    "accuracy": 0.6072727272727273,
+    "robust_accuracy": 0.6072727272727273,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_20k_detach_seed1/model.pt": {
+    "accuracy": 0.48363636363636364,
+    "robust_accuracy": 0.48363636363636364,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_20k_detach_seed2/model.pt": {
+    "accuracy": 0.6036363636363636,
+    "robust_accuracy": 0.6036363636363636,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.1_s0.5_40k/model.pt": {
+    "accuracy": 0.8163636363636364,
+    "robust_accuracy": 0.8163636363636364,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.25_seed1/model.pt": {
+    "accuracy": 0.47454545454545455,
+    "robust_accuracy": 0.47454545454545455,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  },
+  "runs/acc/sem_k0.25_seed2/model.pt": {
+    "accuracy": 0.5581818181818182,
+    "robust_accuracy": 0.5581818181818182,
+    "n_test": 550,
+    "n_inputs": 15799,
+    "cap": 64
+  }
+}

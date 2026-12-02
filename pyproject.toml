@@ -1,0 +1,28 @@
+[project]
+name = "certltl"
+version = "0.1.0"
+description = "Specification, verification and property-driven training of an English-to-LTL language model with Vehicle"
+requires-python = "~=3.11.0"
+dependencies = [
+    "torch==2.11.0",
+    "auto-lirpa",
+    "appdirs>=1.4.4",
+    "transformers==5.24.1",
+    "sentencepiece>=0.2.0",
+    "numpy>=2.0",
+    "matplotlib>=3.9",
+    "vehicle-lang[pytorch]==0.30.0",
+]
+
+[project.optional-dependencies]
+# scripts/vehicle_export.py (ONNX export of the teacher-forced translator for Vehicle / alpha-beta-CROWN)
+export = ["onnx", "onnxruntime"]
+
+[tool.uv.sources]
+# the auto_LiRPA commit used for our results (the submodule of alpha-beta-CROWN e5c7e17); our soundness fixes are
+# applied at import time by certltl.lirpa_patches, the package itself is unmodified
+auto-lirpa = { git = "https://github.com/Verified-Intelligence/auto_LiRPA.git", rev = "5a098e8f9fb5786a428a024981d833d303921f2d" }
+
+[build-system]
+requires = ["uv_build>=0.8,<0.13"]
+build-backend = "uv_build"

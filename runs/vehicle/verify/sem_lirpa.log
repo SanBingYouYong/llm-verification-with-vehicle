@@ -1,0 +1,23 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+p00 verified     8 queries  min lb 0.2036  compile 104s total 110s
+p01 verified     8 queries  min lb 0.1643  compile 101s total 107s
+p02 verified     8 queries  min lb 0.2607  compile 100s total 110s
+p03 verified     6 queries  min lb 0.8886  compile 133s total 137s
+p04 verified     8 queries  min lb 0.1643  compile 98s total 104s
+p05 verified     9 queries  min lb 1.0521  compile 202s total 208s
+p06 verified     8 queries  min lb 0.1643  compile 102s total 108s
+p07 verified     6 queries  min lb 1.1246  compile 140s total 145s
+p08 verified     6 queries  min lb 0.6849  compile 139s total 144s
+p09 verified     6 queries  min lb 0.6849  compile 135s total 140s
+p10 verified     9 queries  min lb 0.7324  compile 101s total 106s
+p11 verified     8 queries  min lb 0.1142  compile 111s total 115s
+p12 verified     6 queries  min lb 0.0801  compile 144s total 150s
+p13 verified     9 queries  min lb 1.0521  compile 215s total 224s
+p14 verified     5 queries  min lb 2.9430  compile 11s total 16s
+p15 verified     8 queries  min lb 0.1643  compile 108s total 117s
+p16 verified     6 queries  min lb 0.8886  compile 140s total 146s
+p17 verified     9 queries  min lb 0.4131  compile 210s total 216s
+p18 verified     6 queries  min lb 1.1246  compile 144s total 149s
+p19 verified     6 queries  min lb 0.8886  compile 140s total 147s
+20/20 verified; wrote runs/vehicle/verify/sem_lirpa.json

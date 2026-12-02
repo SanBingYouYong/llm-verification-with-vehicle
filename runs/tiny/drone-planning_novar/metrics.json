@@ -1,0 +1,27 @@
+{
+  "accuracy_constrained": 0.8284352660841938,
+  "n_test": 1259,
+  "n_train": 5466,
+  "n_params": 677504,
+  "vocab": 147,
+  "unk_rate_test": 0.006354249404289118,
+  "train_time_s": 109.62134504318237,
+  "args": {
+    "domain": "drone-planning",
+    "golden_frac": 1.0,
+    "test_frac": 0.2,
+    "split_seed": 0,
+    "seed": 42,
+    "d_model": 128,
+    "d_ff": 256,
+    "heads": 4,
+    "layers": 2,
+    "norm": "novar",
+    "steps": 4000,
+    "batch_size": 32,
+    "lr": 0.001,
+    "tokenizer": "google-t5/t5-small",
+    "out_dir": "outputs/tiny",
+    "run_name": "drone-planning_f1.0_novar"
+  }
+}

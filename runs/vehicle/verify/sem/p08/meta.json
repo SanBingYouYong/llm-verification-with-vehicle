@@ -1,0 +1,17 @@
+{
+ "problem": 8,
+ "natural": "go to the green room but do not go to yellow",
+ "canonical": "and ( finally ( go to the green room ) , globally ( not ( go to the yellow room ) ) )",
+ "n_enc": 12,
+ "d_model": 128,
+ "T": 29,
+ "V": 196,
+ "region": "semantic",
+ "scale": 1.0,
+ "n_branching": 3,
+ "n_competitor_pairs": 6,
+ "box_width_max": 3.8369972705841064,
+ "onnx_vs_torch_max_abs": 6.866455078125e-05,
+ "model_path": "runs/cert/clean-up_sem1.0_k0.25/model.pt",
+ "problems_pt": "runs/cert/clean-up_sem1.0_k0.25/problems.pt"
+}

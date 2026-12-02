@@ -1,0 +1,6 @@
+p00 verified   459.3s  8 queries  min IBP lb None  patched True  move to the blue room and move into the green room
+p02 verified   485.3s  8 queries  min IBP lb None  patched True  robot c move to the yellow room and then move to the gr
+p08 verified   259.5s  5 queries  min IBP lb None  patched True  move to the pink room
+p10 verified   447.8s  8 queries  min IBP lb None  patched True  go to the red area through green area
+p14 verified   548.7s  8 queries  min IBP lb None  patched True  go to the blue room only and then the yellow room only
+5/5 verified; wrote runs/vehicle/verify/vanilla_sem_a0.002_results.json

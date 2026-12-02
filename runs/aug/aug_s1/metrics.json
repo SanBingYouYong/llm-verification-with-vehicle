@@ -1,0 +1,28 @@
+{
+  "accuracy_constrained": 0.86,
+  "n_test": 550,
+  "n_train": 2886,
+  "n_params": 683776,
+  "vocab": 196,
+  "unk_rate_test": 0.005454545454545455,
+  "train_time_s": 83.86675381660461,
+  "args": {
+    "domain": "clean-up",
+    "golden_frac": 1.0,
+    "test_frac": 0.2,
+    "split_seed": 0,
+    "seed": 1,
+    "d_model": 128,
+    "d_ff": 256,
+    "heads": 4,
+    "layers": 2,
+    "norm": "novar",
+    "steps": 4000,
+    "batch_size": 32,
+    "lr": 0.001,
+    "tokenizer": "google-t5/t5-small",
+    "out_dir": "runs/aug",
+    "run_name": "aug_s1",
+    "augment_synonyms": true
+  }
+}

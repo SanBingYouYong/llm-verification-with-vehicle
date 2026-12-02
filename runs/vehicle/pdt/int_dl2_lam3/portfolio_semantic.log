@@ -1,0 +1,33 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+mini clean-up: 20 problems, method CROWN, device cuda
+INFO     15:36:00     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small "HTTP/1.1 200 OK"
+INFO     15:36:00     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO     15:36:00     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[1/18] certified eps 1.00e+00  attack eps None  (3 branching steps, 29s)  move until you are one square into the yellow room
+[2/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 52s)  travel through the red square room to the large green rectan
+[3/18] certified eps 1.00e+00  attack eps None  (3 branching steps, 25s)  walk to the blue room while avoiding the green room
+[4/18] certified eps 1.00e+00  attack eps None  (5 branching steps, 43s)  move to the large blue room by passing through the small yel
+[5/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 49s)  go to red room and then green room
+[6/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 64s)  go to the red room and get behind the chair and push it to t
+[7/18] certified eps 1.00e+00  attack eps None  (5 branching steps, 54s)  go to the green room through blue
+[8/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 63s)  go to red room go to green room
+[9/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 67s)  go through the yellow room or the red room to get to the gre
+[10/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 75s)  robot goes through red and ends up in blue
+[11/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 72s)  go into the red room and enter the blue room
+[12/18] certified eps 1.00e+00  attack eps None  (3 branching steps, 33s)  avoiding the yellow rectangle travel to the blue area
+[13/18] certified eps 1.00e+00  attack eps None  (5 branching steps, 56s)  go up through the yellow room into the blue room
+[14/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 61s)  go through red to green room
+[15/18] certified eps 1.00e+00  attack eps None  (5 branching steps, 50s)  go to the green room through the blue one
+[16/18] certified eps 1.00e+00  attack eps None  (6 branching steps, 61s)  the robot has to go through the red or yellow room to get to
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/117, inputs=[/116, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/194, inputs=[/193, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/348, inputs=[/284, /347], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+<workspace>/alpha-beta-CROWN/auto_LiRPA/auto_LiRPA/operators/base.py:441: UserWarning: Constant operand of node [96mBoundAdd(name=/406, inputs=[/405, /3], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+[17/18] certified eps 9.18e-01  attack eps None  (3 branching steps, 244s)  go to the blue
+[18/18] certified eps 1.00e+00  attack eps None  (5 branching steps, 54s)  go to the green room through the yellow room
+wrote runs/vehicle/pdt/int_dl2_lam3/portfolio_semantic.json

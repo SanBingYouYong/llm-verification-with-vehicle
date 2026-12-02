@@ -1,0 +1,156 @@
+--- a/auto_LiRPA/operators/softmax.py
++++ b/auto_LiRPA/operators/softmax.py
+@@ -18,6 +18,30 @@
+ from .base import *
+ 
+ 
++def _loo_lse(x):
++    """lse_{j != k} x_j for every k along the last dim."""
++    K = x.shape[-1]
++    eye = torch.eye(K, dtype=torch.bool, device=x.device)
++    return torch.logsumexp(x.unsqueeze(-2).expand(*x.shape, K).masked_fill(eye, float("-inf")), -1)
++
++
++def _log_expm1_over(d):
++    """log(expm1(d) / d) for d >= 0, stable for tiny and huge d (-> 0 as d -> 0)."""
++    small = d < 1e-4
++    mid = (~small) & (d < 20)
++    ds = torch.where(small, d, torch.zeros_like(d))
++    dm = torch.where(mid, d, torch.ones_like(d))
++    dl = torch.where(small | mid, torch.full_like(d, 21.0), d)
++    return torch.where(small, torch.log1p(ds / 2 + ds * ds / 6),
++                       torch.where(mid, torch.log(torch.expm1(dm) / dm),
++                                   dl + torch.log1p(-torch.exp(-dl)) - torch.log(dl)))
++
++
++def _expm1_over(d):
++    """expm1(d) / d for d >= 0 (1 at d = 0)."""
++    return torch.exp(_log_expm1_over(d))
++
++
+ class BoundSoftmaxImpl(nn.Module):
+     def __init__(self, axis):
+         super().__init__()
+@@ -57,99 +81,46 @@
+         assert self.option != 'complex'
+         assert self.perturbed
+         h_L, h_U = v[0]
+-        shift = h_U.max(dim=self.axis, keepdim=True).values
+-        exp_L, exp_U = torch.exp(h_L - shift), torch.exp(h_U - shift)
+-        lower = exp_L / (torch.sum(exp_U, dim=self.axis, keepdim=True)
+-                         - exp_U + exp_L + epsilon)
+-        upper = exp_U / (torch.sum(exp_L, dim=self.axis, keepdim=True)
+-                         - exp_L + exp_U + epsilon)
+-        return lower, upper
++        # Exact interval softmax in log space: lower_k = sigmoid(l_k - lse_{j != k} u_j), upper_k =
++        # sigmoid(u_k - lse_{j != k} l_j). In exp space with a 1e-12 guard, exponentials below
++        # ~1e-12 are swamped: upper bounds become unsound (x0 in [-32, 0], x1 = -30: softmax_1 <= 0.085,
++        # but 0.88 at x0 = -32) and lower bounds of dominant entries collapse (0.012 instead of 1.0).
++        axis = self.axis % h_L.dim()
++        lo, hi = h_L.movedim(axis, -1), h_U.movedim(axis, -1)
++        lower = torch.sigmoid(lo - _loo_lse(hi))
++        upper = torch.sigmoid(hi - _loo_lse(lo))
++        return lower.movedim(-1, axis), upper.movedim(-1, axis)
+ 
+     def _softmax_lse_lower(self, lb_p, ub_p, x0_p):
+-        """Lower bound Jacobian and bias via LSE (Eqs. 39-40).
+-
+-        L_k(x) = e^{x_k} / SE(x; l, u) is convex, so its tangent at x0
+-        gives a valid affine lower bound.
+-        """
+-        # Shift by max(u) for stability.
++        """As auto_LiRPA's BoundSoftmax._softmax_lse_lower (Eqs. 39-40), with a stable chord of exp."""
+         max_u = ub_p.max(dim=-1, keepdim=True)[0]
+-        u_s = ub_p - max_u
+-        l_s = lb_p - max_u
+-        x0_s = x0_p - max_u
+-
+-        diff = u_s - l_s
+-        # Chordal slope and intercept of exp on [l_i, u_i].
+-        kappa = torch.where(
+-            diff > 1e-5,
+-            (torch.exp(u_s) - torch.exp(l_s)) / diff,
+-            torch.exp(u_s))
+-        beta = torch.where(
+-            diff > 1e-5,
+-            (u_s * torch.exp(l_s) - l_s * torch.exp(u_s)) / diff,
+-            torch.exp(u_s) * (1 - u_s))
+-
+-        se_x0 = (kappa * x0_s + beta).sum(dim=-1, keepdim=True)
++        u_s, l_s, x0_s = ub_p - max_u, lb_p - max_u, x0_p - max_u
++        diff = (u_s - l_s).clamp(min=0)
++        kappa = torch.exp(l_s + _log_expm1_over(diff))          # chord slope of exp on [l, u]
++        chord_x0 = torch.exp(l_s) + kappa * (x0_s - l_s)        # = kappa * x0 + beta, without cancellation
++        se_x0 = chord_x0.sum(dim=-1, keepdim=True)
+         L_x0 = torch.exp(x0_s) / se_x0
+         V_k = L_x0 / se_x0
+-
+-        # OPTIMIZED: Return implicit components (D, u, v) instead of full Jacobian
+-        # J_L = diag(L_x0) - outer(V_k, kappa)
+         J_L_comp = (L_x0, V_k, kappa)
+-
+-        # OPTIMIZED: Calculate b_L without full matrix multiplication
+-        # b_L = L_x0 - J_L @ x0_p
+         dot_kappa_x0 = (kappa * x0_p).sum(dim=-1, keepdim=True)
+         b_L = L_x0 - (L_x0 * x0_p) + (V_k * dot_kappa_x0)
+-
+         return J_L_comp, b_L
+ 
+     def _softmax_lse_upper(self, lb_p, ub_p, x0_p, sm_x0, max_x0, sum_exp_x0, eps):
+-        """Upper bound Jacobian and bias via LSE (Eqs. 46-47).
+-
+-        U_k(x) = a_k - c_k (log SE(x) - x_k) is concave, so its tangent
+-        at x0 gives a valid affine upper bound.
+-        """
+-        # p_under_k and p_bar_k (constant probability bounds).
+-        max_u = ub_p.max(dim=-1, keepdim=True)[0]
+-        u_s = ub_p - max_u
+-        l_s = lb_p - max_u
+-        sum_exp_u = torch.exp(u_s).sum(dim=-1, keepdim=True)
+-        p_under = torch.exp(l_s) / (
+-            torch.exp(l_s) - torch.exp(u_s) + sum_exp_u + eps)
+-
+-        max_l = lb_p.max(dim=-1, keepdim=True)[0]
+-        u_sl = ub_p - max_l
+-        l_sl = lb_p - max_l
+-        sum_exp_l = torch.exp(l_sl).sum(dim=-1, keepdim=True)
+-        p_bar = torch.exp(u_sl) / (
+-            torch.exp(u_sl) - torch.exp(l_sl) + sum_exp_l + eps)
+-
+-        p_diff = p_bar - p_under
+-        log_p_bar = torch.log(p_bar + eps)
+-        log_p_under = torch.log(p_under + eps)
+-        log_p_diff = log_p_bar - log_p_under
+-
+-        c_k = torch.where(p_diff > 1e-5, p_diff / log_p_diff, p_bar)
+-        a_k = torch.where(
+-            p_diff > 1e-5,
+-            (p_under * log_p_bar - p_bar * log_p_under) / log_p_diff,
+-            p_bar * (1 - log_p_bar))
+-
+-        # OPTIMIZED: Return implicit components (D, u, v) instead of full Jacobian
+-        # J_U = diag(c_k) - outer(c_k, sm_x0)
++        """As auto_LiRPA's BoundSoftmax._softmax_lse_upper (Eqs. 46-47), in log space."""
++        log_p_under = torch.nn.functional.logsigmoid(lb_p - _loo_lse(ub_p))
++        log_p_bar = torch.nn.functional.logsigmoid(ub_p - _loo_lse(lb_p))
++        D = (log_p_bar - log_p_under).clamp(min=0)
++        p_under = torch.exp(log_p_under)
++        c_k = p_under * _expm1_over(D)                           # chord slope of e^s on [log p_, log p^]
++        a_k = p_under - c_k * log_p_under
+         J_U_comp = (c_k, c_k, sm_x0)
+-
+-        lse_x0 = max_x0 + torch.log(sum_exp_x0 + eps)
++        lse_x0 = max_x0 + torch.log(sum_exp_x0)
+         U_x0 = a_k - c_k * (lse_x0 - x0_p)
+-
+-        # OPTIMIZED: Calculate b_U without full matrix multiplication
+-        # b_U = U_x0 - J_U @ x0_p
+         dot_sm_x0 = (sm_x0 * x0_p).sum(dim=-1, keepdim=True)
+         b_U = U_x0 - (c_k * x0_p) + (c_k * dot_sm_x0)
+-
+         return J_U_comp, b_U
+ 
+-    @staticmethod
+     def _move_dim_to_last(t, dim, ndim):
+         if t is None:
+             return None

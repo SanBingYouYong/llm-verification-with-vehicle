@@ -1,0 +1,17 @@
+{
+ "problem": 9,
+ "natural": "go into the red room through the blue room",
+ "canonical": "finally ( and (  go to the blue room , finally ( go to the red room )  )  )",
+ "n_enc": 10,
+ "d_model": 128,
+ "T": 25,
+ "V": 196,
+ "region": "semantic",
+ "scale": 1.0,
+ "n_branching": 5,
+ "n_competitor_pairs": 8,
+ "box_width_max": 5.386295318603516,
+ "onnx_vs_torch_max_abs": 2.384185791015625e-05,
+ "model_path": "runs/tiny/clean-up_novar/model.pt",
+ "problems_pt": "runs/e1/problems/novar_clean-up.pt"
+}

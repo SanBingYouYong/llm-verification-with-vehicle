@@ -1,0 +1,47 @@
+clean-up: 2886 train, 550 test, vocab 196, 683,776 params
+step 500/4000 loss 0.0491
+step 1000/4000 loss 0.0280
+step 1500/4000 loss 0.0111
+step 2000/4000 loss 0.0164
+step 2500/4000 loss 0.0045
+step 3000/4000 loss 0.0023
+step 3500/4000 loss 0.0045
+step 4000/4000 loss 0.0003
+constrained-greedy test accuracy 0.9073 (n=550), test sentences with an unknown token 0.005, 86s
+wrote runs/aug/aug_s42/
+runs/aug/aug_s42/model.pt: accuracy 0.9073 IBP-cert 0.0073 PGD-robust 0.0218
+clean-up: 2886 train, 550 test, vocab 196, 683,776 params
+step 500/4000 loss 0.0311
+step 1000/4000 loss 0.0167
+step 1500/4000 loss 0.0354
+step 2000/4000 loss 0.0100
+step 2500/4000 loss 0.0048
+step 3000/4000 loss 0.0022
+step 3500/4000 loss 0.0019
+step 4000/4000 loss 0.0025
+constrained-greedy test accuracy 0.8600 (n=550), test sentences with an unknown token 0.005, 84s
+wrote runs/aug/aug_s1/
+runs/aug/aug_s1/model.pt: accuracy 0.8600 IBP-cert 0.0073 PGD-robust 0.0218
+clean-up: 2886 train, 550 test, vocab 196, 683,776 params
+step 500/4000 loss 0.0312
+step 1000/4000 loss 0.0164
+step 1500/4000 loss 0.0038
+step 2000/4000 loss 0.0140
+step 2500/4000 loss 0.0029
+step 3000/4000 loss 0.0018
+step 3500/4000 loss 0.0000
+step 4000/4000 loss 0.0000
+constrained-greedy test accuracy 0.9545 (n=550), test sentences with an unknown token 0.005, 64s
+wrote runs/aug/aug_s2/
+runs/aug/aug_s2/model.pt: accuracy 0.9545 IBP-cert 0.0073 PGD-robust 0.0109
+runs/tiny/clean-up_novar/model.pt: accuracy 0.916, all-paraphrases-correct 0.569 (15799 inputs)
+runs/aug/aug_s42/model.pt: accuracy 0.907, all-paraphrases-correct 0.864 (15799 inputs)
+runs/aug/aug_s1/model.pt: accuracy 0.860, all-paraphrases-correct 0.793 (15799 inputs)
+runs/aug/aug_s2/model.pt: accuracy 0.955, all-paraphrases-correct 0.936 (15799 inputs)
+runs/vehicle/pdt/scratch_default3_dl2_lam1/model.pt: accuracy 0.927, all-paraphrases-correct 0.927 (15799 inputs)
+runs/vehicle/pdt/scratch_default10_dl2_lam1/model.pt: accuracy 0.931, all-paraphrases-correct 0.929 (15799 inputs)
+runs/vehicle/pdt/ft_default_dl2_lam1/model.pt: accuracy 0.745, all-paraphrases-correct 0.740 (15799 inputs)
+mini clean-up: constrained-greedy accuracy 0.9073 (499/550)
+20 problems, 523 decoding steps, 88 with competitors (the rest are forced by the trie)
+wrote runs/aug/aug_s42/problems.pt
+ALL DONE

@@ -1,0 +1,17 @@
+{
+ "problem": 11,
+ "natural": "don t go through the red room while going to the green room",
+ "canonical": "and ( finally ( go to the green room ) , globally ( not ( go to the red room ) ) )",
+ "n_enc": 15,
+ "d_model": 128,
+ "T": 29,
+ "V": 196,
+ "region": "semantic",
+ "scale": 0.002,
+ "n_branching": 3,
+ "n_competitor_pairs": 6,
+ "box_width_max": 0.01077258586883545,
+ "onnx_vs_torch_max_abs": 2.574920654296875e-05,
+ "model_path": "runs/tiny/clean-up_novar/model.pt",
+ "problems_pt": "runs/e1/problems/novar_clean-up.pt"
+}

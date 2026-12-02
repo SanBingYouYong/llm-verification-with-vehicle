@@ -1,0 +1,87 @@
+{
+  "region": "eps",
+  "method": "exact-softmax IBP (certltl.ibp)",
+  "model_path": "runs/cert/clean-up_sem1.0_k0.25/model.pt",
+  "results": [
+    {
+      "natural": "move into the green room while being sure to pass through only the blue room",
+      "certified": 9.009614586830139e-05
+    },
+    {
+      "natural": "go into the yellow room and enter the green room",
+      "certified": 5.21540641784668e-05
+    },
+    {
+      "natural": "the robot moves through the blue room to get to the green room",
+      "certified": 8.676201105117798e-05
+    },
+    {
+      "natural": "avoiding the red rectangle travel to the blue area",
+      "certified": 0.0029058940708637238
+    },
+    {
+      "natural": "robot c move to the yellow room and then move to the green room",
+      "certified": 5.21540641784668e-05
+    },
+    {
+      "natural": "go through either a red or yellow room to enter the green room",
+      "certified": 7.95070081949234e-05
+    },
+    {
+      "natural": "go to the green room only through the yellow room",
+      "certified": 5.21540641784668e-05
+    },
+    {
+      "natural": "go to the green room but avoid the red room",
+      "certified": 0.0016742385923862457
+    },
+    {
+      "natural": "go to the green room but do not go to yellow",
+      "certified": 0.0021779444068670273
+    },
+    {
+      "natural": "get to the green area by avoiding the yellow room",
+      "certified": 0.004114331677556038
+    },
+    {
+      "natural": "go through red room to green room",
+      "certified": 1.535750925540924e-05
+    },
+    {
+      "natural": "go to the yellow room only through the blue room",
+      "certified": 6.916932761669159e-05
+    },
+    {
+      "natural": "go to the green room but avoid using the blue room",
+      "certified": 0.00023895874619483948
+    },
+    {
+      "natural": "go through the yellow or red room and enter the green room",
+      "certified": 7.95070081949234e-05
+    },
+    {
+      "natural": "i want you to go into the green room",
+      "certified": 0.0010927952826023102
+    },
+    {
+      "natural": "go to the green room by first entering the yellow room",
+      "certified": 5.216337740421295e-05
+    },
+    {
+      "natural": "do not take the red room to reach the blue room",
+      "certified": 0.0010277051478624344
+    },
+    {
+      "natural": "pass thru either the green or yellow box to get to the blue box",
+      "certified": 0.002004830166697502
+    },
+    {
+      "natural": "go to the green room avoiding the red room",
+      "certified": 0.0004184804856777191
+    },
+    {
+      "natural": "get to the blue area by avoiding the red room",
+      "certified": 0.002879370003938675
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+[
+ {
+  "problem": 11,
+  "natural": "go to the yellow room only through the blue room",
+  "verdict": "verified",
+  "wall_s": 327.40749955177307,
+  "n_queries": 8,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 0.11422061920166016,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p11/abcrown_work/vnnlib-abcrown-zppmf3le",
+    "patched": true,
+    "ibp_lower_bound": 2.458383560180664,
+    "pgd_margin": 2.45838356,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 21.2054386138916,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p11/abcrown_work/vnnlib-abcrown-enn5_tnl",
+    "patched": true,
+    "ibp_lower_bound": 6.3711042404174805,
+    "pgd_margin": 6.37110519,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 21.165263891220093,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p11/abcrown_work/vnnlib-abcrown-nqaajhfn",
+    "patched": true,
+    "ibp_lower_bound": 4.529563903808594,
+    "pgd_margin": 4.5295639,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 21.25899577140808,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p11/abcrown_work/vnnlib-abcrown-6z62rj0o",
+    "patched": true,
+    "ibp_lower_bound": 2.7489633560180664,
+    "pgd_margin": 2.74896526,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 21.485241651535034,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p11/abcrown_work/vnnlib-abcrown-9b6ndx7d",
+    "patched": true,
+    "ibp_lower_bound": 0.11422061920166016,
+    "pgd_margin": 0.11422253,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 23.551971197128296,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p11/abcrown_work/vnnlib-abcrown-a8zc0z6f",
+    "patched": true,
+    "ibp_lower_bound": 8.603191375732422,
+    "pgd_margin": 8.60319328,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 23.547420024871826,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p11/abcrown_work/vnnlib-abcrown-wx7id0ec",
+    "patched": true,
+    "ibp_lower_bound": 5.735904693603516,
+    "pgd_margin": 5.73590469,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 23.800395488739014,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p11/abcrown_work/vnnlib-abcrown-p6247o3r",
+    "patched": true,
+    "ibp_lower_bound": 7.045275688171387,
+    "pgd_margin": 7.04527569,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 23.688194751739502,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 8/8 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 12,
+  "natural": "go to the green room but avoid using the blue room",
+  "verdict": "verified",
+  "wall_s": 312.0979516506195,
+  "n_queries": 6,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 0.08012580871582031,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p12/abcrown_work/vnnlib-abcrown-3vlttr7e",
+    "patched": true,
+    "ibp_lower_bound": 4.490361213684082,
+    "pgd_margin": 4.49080086,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 26.953075885772705,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p12/abcrown_work/vnnlib-abcrown-v9e5basm",
+    "patched": true,
+    "ibp_lower_bound": 0.08012580871582031,
+    "pgd_margin": 0.08013153,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 25.27490210533142,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p12/abcrown_work/vnnlib-abcrown-1g4wk2uj",
+    "patched": true,
+    "ibp_lower_bound": 6.5926971435546875,
+    "pgd_margin": 6.59270096,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 23.05334186553955,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p12/abcrown_work/vnnlib-abcrown-jvankwm7",
+    "patched": true,
+    "ibp_lower_bound": 7.845863342285156,
+    "pgd_margin": 7.84586716,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 23.02542281150818,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p12/abcrown_work/vnnlib-abcrown-1j_nkph_",
+    "patched": true,
+    "ibp_lower_bound": 6.03388786315918,
+    "pgd_margin": 6.03388786,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 23.233232736587524,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p12/abcrown_work/vnnlib-abcrown-tooaqzs4",
+    "patched": true,
+    "ibp_lower_bound": 7.143790245056152,
+    "pgd_margin": 7.14379025,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 21.40792155265808,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 6/6 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 13,
+  "natural": "go through the yellow or red room and enter the green room",
+  "verdict": "verified",
+  "wall_s": 518.0354948043823,
+  "n_queries": 9,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 1.0520610809326172,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-laumhg0q",
+    "patched": true,
+    "ibp_lower_bound": 2.624823570251465,
+    "pgd_margin": 2.62482357,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 17.953218460083008,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-8cdv316j",
+    "patched": true,
+    "ibp_lower_bound": 6.452528953552246,
+    "pgd_margin": 6.45252895,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 18.114824056625366,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-pkq0h97m",
+    "patched": true,
+    "ibp_lower_bound": 8.255425453186035,
+    "pgd_margin": 8.25545311,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 19.220383405685425,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-k1piy4g4",
+    "patched": true,
+    "ibp_lower_bound": 10.518655776977539,
+    "pgd_margin": 10.51865578,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 34.64167857170105,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-99po7kzv",
+    "patched": true,
+    "ibp_lower_bound": 2.7038307189941406,
+    "pgd_margin": 2.70383072,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 34.51306200027466,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-1m02lf5s",
+    "patched": true,
+    "ibp_lower_bound": 1.0520610809326172,
+    "pgd_margin": 1.05206108,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 32.1543447971344,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-0n8xljnq",
+    "patched": true,
+    "ibp_lower_bound": 6.482794761657715,
+    "pgd_margin": 6.48279381,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 32.37319278717041,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-6ig52g4l",
+    "patched": true,
+    "ibp_lower_bound": 3.7609195709228516,
+    "pgd_margin": 3.76092052,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 31.34835457801819,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p13/abcrown_work/vnnlib-abcrown-dnci1uci",
+    "patched": true,
+    "ibp_lower_bound": 6.418731689453125,
+    "pgd_margin": 6.4187355,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 31.789242267608643,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 9/9 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 14,
+  "natural": "i want you to go into the green room",
+  "verdict": "verified",
+  "wall_s": 196.17922854423523,
+  "n_queries": 5,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 2.9429492950439453,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p14/abcrown_work/vnnlib-abcrown-w3tqiz1b",
+    "patched": true,
+    "ibp_lower_bound": 2.9429492950439453,
+    "pgd_margin": 2.9429493,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 33.95125389099121,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p14/abcrown_work/vnnlib-abcrown-2ku7cb3v",
+    "patched": true,
+    "ibp_lower_bound": 3.73996639251709,
+    "pgd_margin": 3.73996639,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 31.806159019470215,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p14/abcrown_work/vnnlib-abcrown-o3pg2iqt",
+    "patched": true,
+    "ibp_lower_bound": 9.78429126739502,
+    "pgd_margin": 9.78429413,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 30.721189737319946,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p14/abcrown_work/vnnlib-abcrown-i889yk0j",
+    "patched": true,
+    "ibp_lower_bound": 7.853123664855957,
+    "pgd_margin": 7.85312653,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 29.095268726348877,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p14/abcrown_work/vnnlib-abcrown-w560ygsm",
+    "patched": true,
+    "ibp_lower_bound": 8.297733306884766,
+    "pgd_margin": 8.29773712,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 32.00818705558777,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 5/5 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 15,
+  "natural": "go to the green room by first entering the yellow room",
+  "verdict": "verified",
+  "wall_s": 360.2951350212097,
+  "n_queries": 8,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 0.1642913818359375,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p15/abcrown_work/vnnlib-abcrown-ru0cu1t_",
+    "patched": true,
+    "ibp_lower_bound": 2.6248226165771484,
+    "pgd_margin": 2.62482262,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 28.420778512954712,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p15/abcrown_work/vnnlib-abcrown-vlp9t46a",
+    "patched": true,
+    "ibp_lower_bound": 6.4525299072265625,
+    "pgd_margin": 6.45252895,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 31.485827207565308,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p15/abcrown_work/vnnlib-abcrown-6e2a5eg4",
+    "patched": true,
+    "ibp_lower_bound": 2.922548294067383,
+    "pgd_margin": 2.92254734,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 29.396097660064697,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p15/abcrown_work/vnnlib-abcrown-nhkj8uxv",
+    "patched": true,
+    "ibp_lower_bound": 7.610424995422363,
+    "pgd_margin": 7.61042738,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 32.31219434738159,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p15/abcrown_work/vnnlib-abcrown-m0ehdp47",
+    "patched": true,
+    "ibp_lower_bound": 2.084052085876465,
+    "pgd_margin": 2.08405399,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 27.157930850982666,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p15/abcrown_work/vnnlib-abcrown-ewk_cy_e",
+    "patched": true,
+    "ibp_lower_bound": 0.1642913818359375,
+    "pgd_margin": 0.16429234,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 24.37608766555786,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p15/abcrown_work/vnnlib-abcrown-8hyz_xoa",
+    "patched": true,
+    "ibp_lower_bound": 8.897873878479004,
+    "pgd_margin": 8.89787674,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 19.71131420135498,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p15/abcrown_work/vnnlib-abcrown-t5i67oze",
+    "patched": true,
+    "ibp_lower_bound": 7.674139022827148,
+    "pgd_margin": 7.67414093,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 20.600725173950195,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 8/8 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 16,
+  "natural": "do not take the red room to reach the blue room",
+  "verdict": "verified",
+  "wall_s": 373.53083515167236,
+  "n_queries": 6,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 0.8886051177978516,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p16/abcrown_work/vnnlib-abcrown-udfseb_h",
+    "patched": true,
+    "ibp_lower_bound": 5.389142990112305,
+    "pgd_margin": 5.38914871,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 28.42962121963501,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p16/abcrown_work/vnnlib-abcrown-do56jfco",
+    "patched": true,
+    "ibp_lower_bound": 0.8886051177978516,
+    "pgd_margin": 0.88860512,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 28.911598682403564,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p16/abcrown_work/vnnlib-abcrown-75an6vd3",
+    "patched": true,
+    "ibp_lower_bound": 8.739245414733887,
+    "pgd_margin": 8.73924541,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.20715618133545,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p16/abcrown_work/vnnlib-abcrown-9lys0cpl",
+    "patched": true,
+    "ibp_lower_bound": 7.549827575683594,
+    "pgd_margin": 7.54982758,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.65985465049744,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p16/abcrown_work/vnnlib-abcrown-yi0qky__",
+    "patched": true,
+    "ibp_lower_bound": 7.390778541564941,
+    "pgd_margin": 7.39077854,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 36.25640892982483,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p16/abcrown_work/vnnlib-abcrown-2o8tdw0x",
+    "patched": true,
+    "ibp_lower_bound": 6.9219207763671875,
+    "pgd_margin": 6.92192078,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 31.882421731948853,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 6/6 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 17,
+  "natural": "pass thru either the green or yellow box to get to the blue box",
+  "verdict": "verified",
+  "wall_s": 544.559084892273,
+  "n_queries": 9,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 0.41306400299072266,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-4zk_2qsn",
+    "patched": true,
+    "ibp_lower_bound": 4.684042930603027,
+    "pgd_margin": 4.6840477,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 36.386656761169434,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-4ohib4j2",
+    "patched": true,
+    "ibp_lower_bound": 14.828681945800781,
+    "pgd_margin": 14.82868481,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.24100089073181,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-5lj_rh4_",
+    "patched": true,
+    "ibp_lower_bound": 6.076939582824707,
+    "pgd_margin": 6.07694244,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 34.17025089263916,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-cpwdsonu",
+    "patched": true,
+    "ibp_lower_bound": 0.8917579650878906,
+    "pgd_margin": 0.89175797,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 31.15632963180542,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-0eheqxvp",
+    "patched": true,
+    "ibp_lower_bound": 1.5657224655151367,
+    "pgd_margin": 1.56572247,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 29.595921516418457,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-hi9o2q98",
+    "patched": true,
+    "ibp_lower_bound": 0.41306400299072266,
+    "pgd_margin": 0.413064,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 31.398836374282837,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-jzjwkkou",
+    "patched": true,
+    "ibp_lower_bound": 4.280753135681152,
+    "pgd_margin": 4.28075314,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 33.96880578994751,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-li37h0ui",
+    "patched": true,
+    "ibp_lower_bound": 6.326442718505859,
+    "pgd_margin": 6.32644272,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 33.925195932388306,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p17/abcrown_work/vnnlib-abcrown-idfazv1m",
+    "patched": true,
+    "ibp_lower_bound": 4.675825119018555,
+    "pgd_margin": 4.67582512,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 25.442339420318604,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 9/9 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 18,
+  "natural": "go to the green room avoiding the red room",
+  "verdict": "verified",
+  "wall_s": 357.99894881248474,
+  "n_queries": 6,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 1.1246013641357422,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p18/abcrown_work/vnnlib-abcrown-bsu4roax",
+    "patched": true,
+    "ibp_lower_bound": 4.127474784851074,
+    "pgd_margin": 4.12751007,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 27.265444040298462,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p18/abcrown_work/vnnlib-abcrown-60ua_9nc",
+    "patched": true,
+    "ibp_lower_bound": 8.199677467346191,
+    "pgd_margin": 8.19967842,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 27.356828927993774,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p18/abcrown_work/vnnlib-abcrown-gt2x7_br",
+    "patched": true,
+    "ibp_lower_bound": 1.1246013641357422,
+    "pgd_margin": 1.12460327,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 28.857476949691772,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p18/abcrown_work/vnnlib-abcrown-2sifk4gk",
+    "patched": true,
+    "ibp_lower_bound": 9.664799690246582,
+    "pgd_margin": 9.66480064,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 27.15299963951111,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p18/abcrown_work/vnnlib-abcrown-qlqyl3wr",
+    "patched": true,
+    "ibp_lower_bound": 7.899662017822266,
+    "pgd_margin": 7.89966202,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 32.06463932991028,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p18/abcrown_work/vnnlib-abcrown-dtmq38jx",
+    "patched": true,
+    "ibp_lower_bound": 8.379213333129883,
+    "pgd_margin": 8.37921429,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 36.05626177787781,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 6/6 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 19,
+  "natural": "get to the blue area by avoiding the red room",
+  "verdict": "verified",
+  "wall_s": 410.43407940864563,
+  "n_queries": 6,
+  "region": "semantic",
+  "scale": 1.0,
+  "min_ibp_lower_bound": 0.8886079788208008,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/sem/p19/abcrown_work/vnnlib-abcrown-h4hkjvzm",
+    "patched": true,
+    "ibp_lower_bound": 4.293946266174316,
+    "pgd_margin": 4.29394627,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 39.32393980026245,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p19/abcrown_work/vnnlib-abcrown-0s6qmgj_",
+    "patched": true,
+    "ibp_lower_bound": 0.8886079788208008,
+    "pgd_margin": 0.88860893,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 40.79753375053406,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p19/abcrown_work/vnnlib-abcrown-nw8venvn",
+    "patched": true,
+    "ibp_lower_bound": 8.73928451538086,
+    "pgd_margin": 8.73928452,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 42.446898460388184,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p19/abcrown_work/vnnlib-abcrown-x34g_ez7",
+    "patched": true,
+    "ibp_lower_bound": 7.549756050109863,
+    "pgd_margin": 7.549757,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 38.44410014152527,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p19/abcrown_work/vnnlib-abcrown-1bvvncst",
+    "patched": true,
+    "ibp_lower_bound": 7.391153335571289,
+    "pgd_margin": 7.39115334,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 37.40029287338257,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/sem/p19/abcrown_work/vnnlib-abcrown-t6tlz1ab",
+    "patched": true,
+    "ibp_lower_bound": 6.921103477478027,
+    "pgd_margin": 6.92110348,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.884544372558594,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 6/6 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ }
+]

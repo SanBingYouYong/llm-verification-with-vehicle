@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# alpha-beta-CROWN's Python with our auto_LiRPA soundness patches (certltl.lirpa_patches) applied on import.
+# Use as ABCROWN_PYTHON for vnnlib-abcrown's bin/vnnlib-abcrown; neither alpha-beta-CROWN nor vnnlib-abcrown
+# is modified.
+HERE="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+CW="$(cd "$HERE/../.." && pwd)"
+export PYTHONPATH="$HERE/site:$CW/src${PYTHONPATH:+:$PYTHONPATH}"
+exec "${ABCROWN_ROOT:-$CW/../alpha-beta-CROWN}/.venv/bin/python" "$@"

@@ -1,0 +1,87 @@
+{
+  "region": "semantic",
+  "method": "exact-softmax IBP (certltl.ibp)",
+  "model_path": "runs/cert/clean-up_sem1.0_k0.25/model.pt",
+  "results": [
+    {
+      "natural": "move into the green room while being sure to pass through only the blue room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go into the yellow room and enter the green room",
+      "certified": 1.0
+    },
+    {
+      "natural": "the robot moves through the blue room to get to the green room",
+      "certified": 1.0
+    },
+    {
+      "natural": "avoiding the red rectangle travel to the blue area",
+      "certified": 1.0
+    },
+    {
+      "natural": "robot c move to the yellow room and then move to the green room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go through either a red or yellow room to enter the green room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go to the green room only through the yellow room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go to the green room but avoid the red room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go to the green room but do not go to yellow",
+      "certified": 1.0
+    },
+    {
+      "natural": "get to the green area by avoiding the yellow room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go through red room to green room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go to the yellow room only through the blue room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go to the green room but avoid using the blue room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go through the yellow or red room and enter the green room",
+      "certified": 1.0
+    },
+    {
+      "natural": "i want you to go into the green room",
+      "certified": 1.0
+    },
+    {
+      "natural": "go to the green room by first entering the yellow room",
+      "certified": 1.0
+    },
+    {
+      "natural": "do not take the red room to reach the blue room",
+      "certified": 1.0
+    },
+    {
+      "natural": "pass thru either the green or yellow box to get to the blue box",
+      "certified": 1.0
+    },
+    {
+      "natural": "go to the green room avoiding the red room",
+      "certified": 1.0
+    },
+    {
+      "natural": "get to the blue area by avoiding the red room",
+      "certified": 1.0
+    }
+  ]
+}

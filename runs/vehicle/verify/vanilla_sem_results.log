@@ -1,0 +1,8 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+p00 falsified  110.1s  1 queries  min IBP lb None  patched True  move to the blue room and move into the green room
+p02 falsified  111.3s  1 queries  min IBP lb None  patched True  robot c move to the yellow room and then move to the gr
+p08 falsified   19.3s  1 queries  min IBP lb None  patched True  move to the pink room
+p10 falsified  118.9s  1 queries  min IBP lb None  patched True  go to the red area through green area
+p14 falsified  118.9s  1 queries  min IBP lb None  patched True  go to the blue room only and then the yellow room only
+0/5 verified; wrote runs/vehicle/verify/vanilla_sem_results.json

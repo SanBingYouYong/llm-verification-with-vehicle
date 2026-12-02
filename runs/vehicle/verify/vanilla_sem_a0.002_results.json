@@ -1,0 +1,405 @@
+[
+ {
+  "problem": 0,
+  "natural": "move to the blue room and move into the green room",
+  "verdict": "verified",
+  "wall_s": 459.2626037597656,
+  "n_queries": 8,
+  "region": "semantic",
+  "scale": 0.002,
+  "min_ibp_lower_bound": null,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p00/abcrown_work/vnnlib-abcrown-unvodqy3",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 15.09971523,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 43.32951879501343,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p00/abcrown_work/vnnlib-abcrown-kk0_jw1f",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 15.10330772,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 38.51085877418518,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p00/abcrown_work/vnnlib-abcrown-zylfemfu",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 16.54036522,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 40.229840993881226,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p00/abcrown_work/vnnlib-abcrown-fxg9h46m",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 13.00632286,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 38.390669107437134,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p00/abcrown_work/vnnlib-abcrown-unw14_9s",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 12.6271944,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 41.19500803947449,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p00/abcrown_work/vnnlib-abcrown-_4ruw8_7",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 6.33787632,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 40.08527588844299,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p00/abcrown_work/vnnlib-abcrown-a13f5p_b",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 19.80046463,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 34.172733783721924,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p00/abcrown_work/vnnlib-abcrown-vvrmutyh",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 17.11036682,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 32.24162316322327,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 8/8 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 2,
+  "natural": "robot c move to the yellow room and then move to the green room",
+  "verdict": "verified",
+  "wall_s": 485.3325173854828,
+  "n_queries": 8,
+  "region": "semantic",
+  "scale": 0.002,
+  "min_ibp_lower_bound": null,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p02/abcrown_work/vnnlib-abcrown-bu_3ieyn",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 12.87300014,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.34604287147522,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p02/abcrown_work/vnnlib-abcrown-r_tvmpqo",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 10.75700474,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.72935438156128,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p02/abcrown_work/vnnlib-abcrown-nj6e4b78",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 10.76718521,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 39.47113871574402,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p02/abcrown_work/vnnlib-abcrown-j7iarb2z",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 18.82008553,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 42.110769271850586,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p02/abcrown_work/vnnlib-abcrown-d8jxehzm",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 7.87685108,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 46.206382274627686,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p02/abcrown_work/vnnlib-abcrown-uw729mxr",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 8.84634495,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 47.99910855293274,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p02/abcrown_work/vnnlib-abcrown-cvkcw8dp",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 15.86188412,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 43.88534379005432,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p02/abcrown_work/vnnlib-abcrown-q67cjfdr",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 15.33432198,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 42.059107065200806,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 8/8 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 8,
+  "natural": "move to the pink room",
+  "verdict": "verified",
+  "wall_s": 259.47367763519287,
+  "n_queries": 5,
+  "region": "semantic",
+  "scale": 0.002,
+  "min_ibp_lower_bound": null,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p08/abcrown_work/vnnlib-abcrown-rpi91t5z",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 13.93172359,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 43.52584767341614,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p08/abcrown_work/vnnlib-abcrown-jc01j8yz",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 19.50794983,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 44.390682220458984,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p08/abcrown_work/vnnlib-abcrown-vgctkh_z",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 18.26982117,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 45.2223436832428,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p08/abcrown_work/vnnlib-abcrown-whuh5kz0",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 11.7112608,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 45.15589904785156,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p08/abcrown_work/vnnlib-abcrown-nmwwfjch",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 13.99140835,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 44.13861584663391,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 5/5 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 10,
+  "natural": "go to the red area through green area",
+  "verdict": "verified",
+  "wall_s": 447.8293023109436,
+  "n_queries": 8,
+  "region": "semantic",
+  "scale": 0.002,
+  "min_ibp_lower_bound": null,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p10/abcrown_work/vnnlib-abcrown-d90pnll6",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 9.67403793,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 43.05302381515503,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p10/abcrown_work/vnnlib-abcrown-jjr8oofe",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 11.15801239,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 43.17204308509827,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p10/abcrown_work/vnnlib-abcrown-dlw0b6xw",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 18.11604881,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 37.5433886051178,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p10/abcrown_work/vnnlib-abcrown-oh4hfx4k",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 22.2643261,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 27.921345233917236,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p10/abcrown_work/vnnlib-abcrown-mtfjr7zx",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 4.75291443,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 39.01385140419006,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p10/abcrown_work/vnnlib-abcrown-t7_iwsp4",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 17.8342762,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 38.66240835189819,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p10/abcrown_work/vnnlib-abcrown-fpoq2pbu",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 14.90884209,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.976072549819946,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p10/abcrown_work/vnnlib-abcrown-8m4hjozo",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 11.72651482,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 35.847702503204346,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 8/8 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ },
+ {
+  "problem": 14,
+  "natural": "go to the blue room only and then the yellow room only",
+  "verdict": "verified",
+  "wall_s": 548.7337219715118,
+  "n_queries": 8,
+  "region": "semantic",
+  "scale": 0.002,
+  "min_ibp_lower_bound": null,
+  "all_patched": true,
+  "queries": [
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p14/abcrown_work/vnnlib-abcrown-9gyr59nm",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 7.75652313,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 47.644049406051636,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p14/abcrown_work/vnnlib-abcrown-p9r92e_r",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 10.53292561,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 45.99052381515503,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p14/abcrown_work/vnnlib-abcrown-mjhi_cbo",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 11.31515217,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 45.843321800231934,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p14/abcrown_work/vnnlib-abcrown-tpec0h26",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 10.27132893,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 50.93292593955994,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p14/abcrown_work/vnnlib-abcrown-yt4wg8_u",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 2.14470673,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 54.750239610672,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p14/abcrown_work/vnnlib-abcrown-p5e9q7yf",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 15.38879681,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 53.746479749679565,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p14/abcrown_work/vnnlib-abcrown-lw8i55o8",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 12.84824944,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 48.99195837974548,
+    "cex": false
+   },
+   {
+    "dir": "runs/vehicle/verify/vanilla_sem_a0.002/p14/abcrown_work/vnnlib-abcrown-qwts0t9x",
+    "patched": true,
+    "ibp_lower_bound": null,
+    "pgd_margin": 12.62219429,
+    "abcrown_result": "unsat",
+    "abcrown_time_s": 48.43535137176514,
+    "cex": false
+   }
+  ],
+  "vehicle_tail": "  certified [======================================================] 8/8 queries\nVerifying properties:\n    result: \u001b[92m\ud83d\uddf8\u001b[m - alpha-beta-CROWN proved no counterexample exists"
+ }
+]

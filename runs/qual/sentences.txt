@@ -1,0 +1,6 @@
+go to the red room without passing through the blue room
+go towards the blue room and avoid the green room
+the robot goes through green to get to red
+move into the red room
+go to blue room by using green or yellow rooms first
+pass through the small green room to get to the large yellow room

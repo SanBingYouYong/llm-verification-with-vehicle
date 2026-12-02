@@ -1,0 +1,22 @@
+# alpha-beta-CROWN configuration for the synonym boxes: interval bound propagation (IBP) with the exact
+# interval softmax (auto_LiRPA softmax "lse", patched by certltl.lirpa_patches), as the trusted reference
+# `scripts/e1_bounds.py --configs lse:IBP`. No branch and bound: alpha-CROWN gives NaN on these models and
+# splitting ReLUs does not help wide boxes; what IBP does not prove is reported unknown (Vehicle: timeout).
+general:
+  device: cuda
+  conv_mode: matrix
+  complete_verifier: skip
+model:
+  bound_opts: "{'softmax': 'lse', 'exp': 'no-max-input', 'fixed_reducemax_index': True}"
+solver:
+  bound_prop_method: ibp
+attack:
+  pgd_order: before
+bab:
+  branching:
+    input_split:
+      # Not used for splitting (complete_verifier: skip). Without it α,β-CROWN enables "nonlinear split" for the
+      # softmax/exp nodes, and when the bound is not positive build() calls precompute_A with the IBP upper bound
+      # tensor as A: "RuntimeError: Tensor.__contains__ only supports Tensor or scalar, but you passed in a <class 'str'>"
+      # (beta_CROWN_solver.py:745). With it, an unproved query ends as "timeout" (-> unknown) as it should.
+      enable: true

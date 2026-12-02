@@ -1,0 +1,17 @@
+{
+ "problem": 7,
+ "natural": "go to the green room but avoid the red room",
+ "canonical": "and ( finally ( go to the green room ) , globally ( not ( go to the red room ) ) )",
+ "n_enc": 11,
+ "d_model": 128,
+ "T": 29,
+ "V": 196,
+ "region": "eps",
+ "scale": 1.0,
+ "n_branching": 3,
+ "n_competitor_pairs": 6,
+ "box_width_max": 2.2293381690979004,
+ "onnx_vs_torch_max_abs": 5.0067901611328125e-05,
+ "model_path": "runs/cert/clean-up_sem1.0_k0.25/model.pt",
+ "problems_pt": "runs/cert/clean-up_sem1.0_k0.25/problems.pt"
+}

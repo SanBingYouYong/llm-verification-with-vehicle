@@ -1,0 +1,17 @@
+{
+ "problem": 3,
+ "natural": "avoiding the red rectangle travel to the blue area",
+ "canonical": "and ( finally ( go to the blue room ) , globally ( not ( go to the red room ) ) )",
+ "n_enc": 11,
+ "d_model": 128,
+ "T": 29,
+ "V": 196,
+ "region": "semantic",
+ "scale": 3.0,
+ "n_branching": 3,
+ "n_competitor_pairs": 6,
+ "box_width_max": 11.510991096496582,
+ "onnx_vs_torch_max_abs": 1.9073486328125e-05,
+ "model_path": "runs/cert/clean-up_sem1.0_k0.25/model.pt",
+ "problems_pt": "runs/cert/clean-up_sem1.0_k0.25/problems.pt"
+}

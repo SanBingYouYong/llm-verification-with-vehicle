@@ -1,0 +1,26 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+mini clean-up: 20 problems, method CROWN, device cuda
+INFO     17:07:47     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small "HTTP/1.1 200 OK"
+INFO     17:07:47     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO     17:07:47     [_client.py:1079] HTTP Request: GET https://huggingface.co/api/models/google-t5/t5-small/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[1/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 37s)  go into the red room without crossing the yellow room
+[2/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 69s)  first go to red room then go to green room
+[3/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 69s)  go to green or yellow room to blue room
+[4/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 57s)  the robot moves towards the red room through the blue room
+[5/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 35s)  get to the yellow area by avoiding the green room
+[6/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 34s)  walk through any room except the blue room to enter the yell
+[7/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 58s)  move toward the green room then into the yellow room
+[8/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 71s)  go through the yellow or blue room and enter the green room
+[9/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 38s)  go only through rooms that are not red to get to the blue ro
+[10/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 36s)  go to the yellow room through the room that is not green
+[11/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 64s)  the robot has to go through the yellow or red room to get to
+[12/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 26s)  go into the yellow room without going through the red room
+[13/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 34s)  go to large green room through yellow room
+[14/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 32s)  go into the yellow room and enter the green room
+[15/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 38s)  go through the red or blue room to enter the yellow room
+[16/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 35s)  go through the blue to get to the green
+[17/19] certified eps 1.00e+00  attack eps None  (5 branching steps, 36s)  move through the yellow rooms to get to the blue room
+[18/19] certified eps 1.00e+00  attack eps None  (6 branching steps, 56s)  move to the red room retrieve the chair and push it back to 
+[19/19] certified eps 1.00e+00  attack eps None  (3 branching steps, 31s)  go to the green room but avoid going through the yellow room
+wrote runs/acc/sem_k0.1_40k/portfolio_semantic.json

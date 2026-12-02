@@ -1,0 +1,150 @@
+unit tests per op (violations / values): {'neg': '0/23040', 'exp': '0/23040', 'max': '0/14080', 'min': '0/14080', 'sum': '0/14080', 'getitem': '0/11520', 'permute': '0/23040', 'reshape': '0/23040', 'as_tensor': '0/23040', 'neg_op': '0/23040', 'add': '0/138240', 'sub': '0/138240', 'mul': '0/138240', 'maximum': '0/138240', 'minimum': '0/138240', 'add_op': '0/138240', 'sub_op': '0/138240', 'mul_op': '0/138240', 'stack': '0/276480', 'where': '0/138240', 'log': '0/7680', 'div': '0/122880', '1/x': '0/30720', 'rtruediv': '0/30720'}
+[OK ] e2e margins clean-up_novar batch0 scale 0.001 uniform: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.001 corner: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.001 pgd-min-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.001 pgd-max-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e lambda clean-up_novar batch0 scale 0.001 vehicle delta 0.0: 108 values, 0 violations, min slack lo 8.57e+16 hi 4.11
+     loss vehicle delta 0.0: interval 8.57e+16 >= at points 3.14: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.001 vehicle delta 1.0: 108 values, 0 violations, min slack lo 8.57e+16 hi 5.11
+     loss vehicle delta 1.0: interval 8.57e+16 >= at points 4.14: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.001 dl2 delta 0.0: 108 values, 0 violations, min slack lo 0.318 hi inf
+     loss dl2 delta 0.0: interval 2.137e+18 >= at points 3.14: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.001 dl2 delta 1.0: 108 values, 0 violations, min slack lo 0.238 hi inf
+     loss dl2 delta 1.0: interval 2.137e+18 >= at points 4.196: True
+[OK ] e2e margins clean-up_novar batch0 scale 0.01 uniform: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.01 corner: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.01 pgd-min-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.01 pgd-max-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e lambda clean-up_novar batch0 scale 0.01 vehicle delta 0.0: 108 values, 0 violations, min slack lo 8.73e+17 hi 4.04
+     loss vehicle delta 0.0: interval 8.731e+17 >= at points 3.302: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.01 vehicle delta 1.0: 108 values, 0 violations, min slack lo 8.73e+17 hi 5.04
+     loss vehicle delta 1.0: interval 8.731e+17 >= at points 4.302: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.01 dl2 delta 0.0: 108 values, 0 violations, min slack lo 0.303 hi inf
+     loss dl2 delta 0.0: interval 3.684e+19 >= at points 3.302: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.01 dl2 delta 1.0: 108 values, 0 violations, min slack lo 0.218 hi inf
+     loss dl2 delta 1.0: interval 3.684e+19 >= at points 4.584: True
+[OK ] e2e margins clean-up_novar batch0 scale 0.1 uniform: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.1 corner: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.1 pgd-min-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 0.1 pgd-max-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e lambda clean-up_novar batch0 scale 0.1 vehicle delta 0.0: 108 values, 0 violations, min slack lo 1.91e+19 hi 3.47
+     loss vehicle delta 0.0: interval 1.909e+19 >= at points 4.618: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.1 vehicle delta 1.0: 108 values, 0 violations, min slack lo 1.91e+19 hi 4.47
+     loss vehicle delta 1.0: interval 1.909e+19 >= at points 5.618: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.1 dl2 delta 0.0: 108 values, 0 violations, min slack lo 0.0771 hi inf
+     loss dl2 delta 0.0: interval 1.228e+21 >= at points 12.97: True
+[OK ] e2e lambda clean-up_novar batch0 scale 0.1 dl2 delta 1.0: 108 values, 0 violations, min slack lo 0.0501 hi inf
+     loss dl2 delta 1.0: interval 1.228e+21 >= at points 19.97: True
+[OK ] e2e margins clean-up_novar batch0 scale 1.0 uniform: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 1.0 corner: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 1.0 synonyms: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 1.0 pgd-min-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch0 scale 1.0 pgd-max-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e lambda clean-up_novar batch0 scale 1.0 vehicle delta 0.0: 156 values, 0 violations, min slack lo 1.48e+20 hi 0
+     loss vehicle delta 0.0: interval 1.478e+20 >= at points 50.41: True
+[OK ] e2e lambda clean-up_novar batch0 scale 1.0 vehicle delta 1.0: 156 values, 0 violations, min slack lo 1.48e+20 hi 0
+     loss vehicle delta 1.0: interval 1.478e+20 >= at points 51.41: True
+[OK ] e2e lambda clean-up_novar batch0 scale 1.0 dl2 delta 0.0: 156 values, 0 violations, min slack lo 0.00133 hi nan
+     loss dl2 delta 0.0: interval 9.438e+21 >= at points 754.6: True
+[OK ] e2e lambda clean-up_novar batch0 scale 1.0 dl2 delta 1.0: 156 values, 0 violations, min slack lo 0.00126 hi nan
+     loss dl2 delta 1.0: interval 9.438e+21 >= at points 796.2: True
+[OK ] e2e margins clean-up_novar batch256 scale 0.001 uniform: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.001 corner: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.001 pgd-min-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.001 pgd-max-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e lambda clean-up_novar batch256 scale 0.001 vehicle delta 0.0: 108 values, 0 violations, min slack lo 3.11e+16 hi 5.06
+     loss vehicle delta 0.0: interval 3.113e+16 >= at points 4.109: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.001 vehicle delta 1.0: 108 values, 0 violations, min slack lo 3.11e+16 hi 6.06
+     loss vehicle delta 1.0: interval 3.113e+16 >= at points 5.109: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.001 dl2 delta 0.0: 108 values, 0 violations, min slack lo 0.133 hi inf
+     loss dl2 delta 0.0: interval 1.817e+18 >= at points 7.52: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.001 dl2 delta 1.0: 108 values, 0 violations, min slack lo 0.103 hi inf
+     loss dl2 delta 1.0: interval 1.817e+18 >= at points 9.709: True
+[OK ] e2e margins clean-up_novar batch256 scale 0.01 uniform: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.01 corner: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.01 pgd-min-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.01 pgd-max-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e lambda clean-up_novar batch256 scale 0.01 vehicle delta 0.0: 108 values, 0 violations, min slack lo 5.06e+17 hi 4.78
+     loss vehicle delta 0.0: interval 5.058e+17 >= at points 4.375: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.01 vehicle delta 1.0: 108 values, 0 violations, min slack lo 5.06e+17 hi 5.78
+     loss vehicle delta 1.0: interval 5.058e+17 >= at points 5.375: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.01 dl2 delta 0.0: 108 values, 0 violations, min slack lo 0.125 hi inf
+     loss dl2 delta 0.0: interval 3.486e+19 >= at points 7.991: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.01 dl2 delta 1.0: 108 values, 0 violations, min slack lo 0.0944 hi inf
+     loss dl2 delta 1.0: interval 3.486e+19 >= at points 10.59: True
+[OK ] e2e margins clean-up_novar batch256 scale 0.1 uniform: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.1 corner: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.1 pgd-min-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 0.1 pgd-max-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e lambda clean-up_novar batch256 scale 0.1 vehicle delta 0.0: 108 values, 0 violations, min slack lo 1.21e+19 hi 3.5
+     loss vehicle delta 0.0: interval 1.21e+19 >= at points 6.935: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.1 vehicle delta 1.0: 108 values, 0 violations, min slack lo 1.21e+19 hi 4.5
+     loss vehicle delta 1.0: interval 1.21e+19 >= at points 7.935: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.1 dl2 delta 0.0: 108 values, 0 violations, min slack lo 0.0513 hi inf
+     loss dl2 delta 0.0: interval 1.024e+21 >= at points 19.49: True
+[OK ] e2e lambda clean-up_novar batch256 scale 0.1 dl2 delta 1.0: 108 values, 0 violations, min slack lo 0.0364 hi inf
+     loss dl2 delta 1.0: interval 1.024e+21 >= at points 27.49: True
+[OK ] e2e margins clean-up_novar batch256 scale 1.0 uniform: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 1.0 corner: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 1.0 synonyms: 5419008 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 1.0 pgd-min-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e margins clean-up_novar batch256 scale 1.0 pgd-max-margin: 451584 values, 0 violations, min slack lo 0 hi 0
+[OK ] e2e lambda clean-up_novar batch256 scale 1.0 vehicle delta 0.0: 156 values, 0 violations, min slack lo 9.13e+19 hi 0
+     loss vehicle delta 0.0: interval 9.131e+19 >= at points 55.97: True
+[OK ] e2e lambda clean-up_novar batch256 scale 1.0 vehicle delta 1.0: 156 values, 0 violations, min slack lo 9.13e+19 hi 0
+     loss vehicle delta 1.0: interval 9.131e+19 >= at points 56.97: True
+[OK ] e2e lambda clean-up_novar batch256 scale 1.0 dl2 delta 0.0: 156 values, 0 violations, min slack lo 0.00135 hi nan
+     loss dl2 delta 0.0: interval 7.733e+21 >= at points 740.3: True
+[OK ] e2e lambda clean-up_novar batch256 scale 1.0 dl2 delta 1.0: 156 values, 0 violations, min slack lo 0.00128 hi nan
+     loss dl2 delta 1.0: interval 7.733e+21 >= at points 779.8: True
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 0.1 uniform: 5419008 values, 0 violations, min slack lo -2.29e-05 hi -5.72e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 0.1 corner: 5419008 values, 0 violations, min slack lo -2.29e-05 hi -5.72e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 0.1 pgd-min-margin: 451584 values, 0 violations, min slack lo -2.29e-05 hi -5.72e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 0.1 pgd-max-margin: 451584 values, 0 violations, min slack lo -2.29e-05 hi -5.72e-05
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch0 scale 0.1 vehicle delta 0.0: 108 values, 0 violations, min slack lo 0 hi 0
+     loss vehicle delta 0.0: interval 4.53 >= at points 4.53: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch0 scale 0.1 vehicle delta 1.0: 108 values, 0 violations, min slack lo 0 hi 0
+     loss vehicle delta 1.0: interval 5.53 >= at points 5.53: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch0 scale 0.1 dl2 delta 0.0: 108 values, 0 violations, min slack lo 0 hi 0
+     loss dl2 delta 0.0: interval 15.03 >= at points 15.03: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch0 scale 0.1 dl2 delta 1.0: 108 values, 0 violations, min slack lo 0 hi 0
+     loss dl2 delta 1.0: interval 27.89 >= at points 27.89: True
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 1.0 uniform: 5419008 values, 0 violations, min slack lo -2.19e-05 hi -4.29e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 1.0 corner: 5419008 values, 0 violations, min slack lo -2.19e-05 hi -4.29e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 1.0 synonyms: 5419008 values, 0 violations, min slack lo -2.19e-05 hi -4.29e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 1.0 pgd-min-margin: 451584 values, 0 violations, min slack lo -2.19e-05 hi -4.29e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch0 scale 1.0 pgd-max-margin: 451584 values, 0 violations, min slack lo -2.19e-05 hi -4.29e-05
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch0 scale 1.0 vehicle delta 0.0: 156 values, 0 violations, min slack lo 0 hi 0
+     loss vehicle delta 0.0: interval 4.53 >= at points 4.53: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch0 scale 1.0 vehicle delta 1.0: 156 values, 0 violations, min slack lo 0 hi 0
+     loss vehicle delta 1.0: interval 5.53 >= at points 5.53: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch0 scale 1.0 dl2 delta 0.0: 156 values, 0 violations, min slack lo 1.49e-08 hi 2.24e-08
+     loss dl2 delta 0.0: interval 15.03 >= at points 15.03: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch0 scale 1.0 dl2 delta 1.0: 156 values, 0 violations, min slack lo 3.73e-09 hi 7.45e-09
+     loss dl2 delta 1.0: interval 27.89 >= at points 27.89: True
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 0.1 uniform: 5419008 values, 0 violations, min slack lo -5.72e-05 hi -2.81e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 0.1 corner: 5419008 values, 0 violations, min slack lo -5.72e-05 hi -2.81e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 0.1 pgd-min-margin: 451584 values, 0 violations, min slack lo -5.72e-05 hi -2.81e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 0.1 pgd-max-margin: 451584 values, 0 violations, min slack lo -5.72e-05 hi -2.81e-05
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch256 scale 0.1 vehicle delta 0.0: 108 values, 0 violations, min slack lo 9.54e-07 hi -9.54e-07
+     loss vehicle delta 0.0: interval 2.188 >= at points 2.188: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch256 scale 0.1 vehicle delta 1.0: 108 values, 0 violations, min slack lo 9.54e-07 hi -9.54e-07
+     loss vehicle delta 1.0: interval 3.188 >= at points 3.188: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch256 scale 0.1 dl2 delta 0.0: 108 values, 0 violations, min slack lo -1.49e-08 hi 1.49e-08
+     loss dl2 delta 0.0: interval 10.67 >= at points 10.67: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch256 scale 0.1 dl2 delta 1.0: 108 values, 0 violations, min slack lo -2.24e-08 hi 2.24e-08
+     loss dl2 delta 1.0: interval 23.01 >= at points 23.01: True
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 1.0 uniform: 5419008 values, 0 violations, min slack lo -1.14e-05 hi -1.14e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 1.0 corner: 5419008 values, 0 violations, min slack lo -1.14e-05 hi -1.14e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 1.0 synonyms: 5419008 values, 0 violations, min slack lo -1.14e-05 hi -1.14e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 1.0 pgd-min-margin: 451584 values, 0 violations, min slack lo -1.14e-05 hi -1.14e-05
+[OK ] e2e margins clean-up_sem1.0_k0.25 batch256 scale 1.0 pgd-max-margin: 451584 values, 0 violations, min slack lo -1.14e-05 hi -1.14e-05
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch256 scale 1.0 vehicle delta 0.0: 156 values, 0 violations, min slack lo 1.19e-06 hi -7.15e-07
+     loss vehicle delta 0.0: interval 2.188 >= at points 2.188: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch256 scale 1.0 vehicle delta 1.0: 156 values, 0 violations, min slack lo 1.19e-06 hi -7.15e-07
+     loss vehicle delta 1.0: interval 3.188 >= at points 3.188: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch256 scale 1.0 dl2 delta 0.0: 156 values, 0 violations, min slack lo 7.45e-09 hi 4.47e-08
+     loss dl2 delta 0.0: interval 10.67 >= at points 10.67: True
+[OK ] e2e lambda clean-up_sem1.0_k0.25 batch256 scale 1.0 dl2 delta 1.0: 156 values, 0 violations, min slack lo -1.12e-08 hi 3.35e-08
+     loss dl2 delta 1.0: interval 23.01 >= at points 23.01: True
+TOTAL violations: 0

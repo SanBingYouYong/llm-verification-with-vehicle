@@ -1,0 +1,52 @@
+unit tests per op (violations / values): {'neg': '0/23040', 'exp': '0/23040', 'max': '0/14080', 'min': '0/14080', 'sum': '0/14080', 'getitem': '0/11520', 'permute': '0/23040', 'reshape': '0/23040', 'as_tensor': '0/23040', 'neg_op': '0/23040', 'add': '0/138240', 'sub': '0/138240', 'mul': '0/138240', 'maximum': '0/138240', 'minimum': '0/138240', 'add_op': '0/138240', 'sub_op': '0/138240', 'mul_op': '0/138240', 'stack': '0/276480', 'where': '0/138240', 'log': '0/7680', 'div': '0/122880', '1/x': '0/30720', 'rtruediv': '0/30720'}
+[OK ] e2e margins int_dl2_lam10 batch0 scale 0.1 uniform: 5419008 values, 0 violations, min slack lo -7.63e-06 hi -1.14e-05
+[OK ] e2e margins int_dl2_lam10 batch0 scale 0.1 corner: 5419008 values, 0 violations, min slack lo -7.63e-06 hi -1.14e-05
+[OK ] e2e margins int_dl2_lam10 batch0 scale 0.1 pgd-min-margin: 451584 values, 0 violations, min slack lo -7.63e-06 hi -1.14e-05
+[OK ] e2e margins int_dl2_lam10 batch0 scale 0.1 pgd-max-margin: 451584 values, 0 violations, min slack lo -7.63e-06 hi -1.14e-05
+[OK ] e2e lambda int_dl2_lam10 batch0 scale 0.1 vehicle delta 0.0: 108 values, 0 violations, min slack lo 0.00438 hi 0.00438
+     loss vehicle delta 0.0: interval 1.079 >= at points 1.074: True
+[OK ] e2e lambda int_dl2_lam10 batch0 scale 0.1 vehicle delta 1.0: 108 values, 0 violations, min slack lo 0.00438 hi 0.00438
+     loss vehicle delta 1.0: interval 2.079 >= at points 2.074: True
+[OK ] e2e lambda int_dl2_lam10 batch0 scale 0.1 dl2 delta 0.0: 108 values, 0 violations, min slack lo 0.000472 hi 0.000473
+     loss dl2 delta 0.0: interval 3.05 >= at points 3.045: True
+[OK ] e2e lambda int_dl2_lam10 batch0 scale 0.1 dl2 delta 1.0: 108 values, 0 violations, min slack lo 0.000151 hi 0.000153
+     loss dl2 delta 1.0: interval 8.744 >= at points 8.733: True
+[OK ] e2e margins int_dl2_lam10 batch0 scale 1.0 uniform: 5419008 values, 0 violations, min slack lo -7.63e-06 hi -4.77e-06
+[OK ] e2e margins int_dl2_lam10 batch0 scale 1.0 corner: 5419008 values, 0 violations, min slack lo -7.63e-06 hi -4.77e-06
+[OK ] e2e margins int_dl2_lam10 batch0 scale 1.0 synonyms: 5419008 values, 0 violations, min slack lo -7.63e-06 hi -4.77e-06
+[OK ] e2e margins int_dl2_lam10 batch0 scale 1.0 pgd-min-margin: 451584 values, 0 violations, min slack lo -7.63e-06 hi -4.77e-06
+[OK ] e2e margins int_dl2_lam10 batch0 scale 1.0 pgd-max-margin: 451584 values, 0 violations, min slack lo -7.63e-06 hi -4.77e-06
+[OK ] e2e lambda int_dl2_lam10 batch0 scale 1.0 vehicle delta 0.0: 156 values, 0 violations, min slack lo 0.0286 hi 0.0286
+     loss vehicle delta 0.0: interval 1.103 >= at points 1.075: True
+[OK ] e2e lambda int_dl2_lam10 batch0 scale 1.0 vehicle delta 1.0: 156 values, 0 violations, min slack lo 0.0286 hi 0.0286
+     loss vehicle delta 1.0: interval 2.103 >= at points 2.075: True
+[OK ] e2e lambda int_dl2_lam10 batch0 scale 1.0 dl2 delta 0.0: 156 values, 0 violations, min slack lo 0.00306 hi 0.00311
+     loss dl2 delta 0.0: interval 3.074 >= at points 3.045: True
+[OK ] e2e lambda int_dl2_lam10 batch0 scale 1.0 dl2 delta 1.0: 156 values, 0 violations, min slack lo 0.00167 hi 0.00174
+     loss dl2 delta 1.0: interval 8.864 >= at points 8.733: True
+[OK ] e2e margins int_dl2_lam10 batch256 scale 0.1 uniform: 5419008 values, 0 violations, min slack lo -5.72e-06 hi -6.68e-06
+[OK ] e2e margins int_dl2_lam10 batch256 scale 0.1 corner: 5419008 values, 0 violations, min slack lo -5.72e-06 hi -6.68e-06
+[OK ] e2e margins int_dl2_lam10 batch256 scale 0.1 pgd-min-margin: 451584 values, 0 violations, min slack lo -5.72e-06 hi -6.68e-06
+[OK ] e2e margins int_dl2_lam10 batch256 scale 0.1 pgd-max-margin: 451584 values, 0 violations, min slack lo -5.72e-06 hi -6.68e-06
+[OK ] e2e lambda int_dl2_lam10 batch256 scale 0.1 vehicle delta 0.0: 108 values, 0 violations, min slack lo -9.54e-07 hi 9.54e-07
+     loss vehicle delta 0.0: interval 3.056 >= at points 3.056: True
+[OK ] e2e lambda int_dl2_lam10 batch256 scale 0.1 vehicle delta 1.0: 108 values, 0 violations, min slack lo -9.54e-07 hi 9.54e-07
+     loss vehicle delta 1.0: interval 4.056 >= at points 4.056: True
+[OK ] e2e lambda int_dl2_lam10 batch256 scale 0.1 dl2 delta 0.0: 108 values, 0 violations, min slack lo 9.89e-05 hi 9.9e-05
+     loss dl2 delta 0.0: interval 5.964 >= at points 5.96: True
+[OK ] e2e lambda int_dl2_lam10 batch256 scale 0.1 dl2 delta 1.0: 108 values, 0 violations, min slack lo 6.43e-05 hi 6.52e-05
+     loss dl2 delta 1.0: interval 14.45 >= at points 14.44: True
+[OK ] e2e margins int_dl2_lam10 batch256 scale 1.0 uniform: 5419008 values, 0 violations, min slack lo -5.72e-06 hi -3.81e-06
+[OK ] e2e margins int_dl2_lam10 batch256 scale 1.0 corner: 5419008 values, 0 violations, min slack lo -5.72e-06 hi -3.81e-06
+[OK ] e2e margins int_dl2_lam10 batch256 scale 1.0 synonyms: 5419008 values, 0 violations, min slack lo -5.72e-06 hi -3.81e-06
+[OK ] e2e margins int_dl2_lam10 batch256 scale 1.0 pgd-min-margin: 451584 values, 0 violations, min slack lo -5.72e-06 hi -3.81e-06
+[OK ] e2e margins int_dl2_lam10 batch256 scale 1.0 pgd-max-margin: 451584 values, 0 violations, min slack lo -5.72e-06 hi -3.81e-06
+[OK ] e2e lambda int_dl2_lam10 batch256 scale 1.0 vehicle delta 0.0: 156 values, 0 violations, min slack lo -9.54e-07 hi 9.54e-07
+     loss vehicle delta 0.0: interval 3.056 >= at points 3.056: True
+[OK ] e2e lambda int_dl2_lam10 batch256 scale 1.0 vehicle delta 1.0: 156 values, 0 violations, min slack lo -9.54e-07 hi 9.54e-07
+     loss vehicle delta 1.0: interval 4.056 >= at points 4.056: True
+[OK ] e2e lambda int_dl2_lam10 batch256 scale 1.0 dl2 delta 0.0: 156 values, 0 violations, min slack lo 0.000839 hi 0.000843
+     loss dl2 delta 0.0: interval 5.992 >= at points 5.961: True
+[OK ] e2e lambda int_dl2_lam10 batch256 scale 1.0 dl2 delta 1.0: 156 values, 0 violations, min slack lo 0.000557 hi 0.000563
+     loss dl2 delta 1.0: interval 14.56 >= at points 14.44: True
+TOTAL violations: 0

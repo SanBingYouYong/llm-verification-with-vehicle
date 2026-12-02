@@ -1,0 +1,8 @@
+<repo>/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+p00 falsified  109.3s  1 queries  min IBP lb None  patched True  move into the green room while being sure to pass throu
+p03 error      170.8s  1 queries  min IBP lb -1459667.25  patched True  avoiding the red rectangle travel to the blue area
+p07 falsified  139.7s  1 queries  min IBP lb None  patched True  go to the green room but avoid the red room
+p10 unknown    129.9s  1 queries  min IBP lb -1885522.5  patched True  go through red room to green room
+p14 unknown     39.0s  1 queries  min IBP lb -592147.0  patched True  i want you to go into the green room
+0/5 verified; wrote runs/vehicle/verify/sem_x3_results.json

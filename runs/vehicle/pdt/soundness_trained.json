@@ -1,0 +1,7695 @@
+{
+ "total_violations": 372,
+ "models": [
+  "runs/vehicle/pdt/int_dl2_lam1/model.pt",
+  "runs/vehicle/pdt/int_vehicle_lam1/model.pt"
+ ],
+ "tests": [
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum any",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem any",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op any",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack any const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where any",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where any const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum pos",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem pos",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack pos const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where pos const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit log pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit exp neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit min neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit sum neg",
+   "n_values": 128,
+   "violations": 0
+  },
+  {
+   "test": "unit getitem neg",
+   "n_values": 384,
+   "violations": 0
+  },
+  {
+   "test": "unit permute neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit reshape neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit as_tensor neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit neg_op neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit maximum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit minimum neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit add_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit sub_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit mul_op neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg",
+   "n_values": 6144,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-right",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit stack neg const-left",
+   "n_values": 1536,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-right",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit where neg const-left",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div pos",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv pos",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div neg",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv neg",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_lo",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_lo",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit div zero_hi",
+   "n_values": 3072,
+   "violations": 0
+  },
+  {
+   "test": "unit 1/x zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit rtruediv zero_hi",
+   "n_values": 768,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit max big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit min big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "unit sum big",
+   "n_values": 512,
+   "violations": 0
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 0.1 uniform",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -1.239776611328125e-05,
+   "min_slack_hi": -2.09808349609375e-05,
+   "mean_width": 2.6582746505737305
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 0.1 corner",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -1.239776611328125e-05,
+   "min_slack_hi": -2.09808349609375e-05,
+   "mean_width": 2.6582746505737305
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 0.1 pgd-min-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -1.239776611328125e-05,
+   "min_slack_hi": -2.09808349609375e-05,
+   "mean_width": 2.6582746505737305
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 0.1 pgd-max-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -1.239776611328125e-05,
+   "min_slack_hi": -2.09808349609375e-05,
+   "mean_width": 2.6582746505737305
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch0 scale 0.1 vehicle delta 0.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": 9.5367431640625e-07,
+   "min_slack_hi": -9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch0 scale 0.1 vehicle 0.0",
+   "interval_loss": 1.0064096450805664,
+   "point_loss": 1.00640869140625,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch0 scale 0.1 vehicle delta 1.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": 9.5367431640625e-07,
+   "min_slack_hi": -9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch0 scale 0.1 vehicle 1.0",
+   "interval_loss": 2.0064096450805664,
+   "point_loss": 2.00640869140625,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch0 scale 0.1 dl2 delta 0.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": 0.0,
+   "min_slack_hi": 0.0,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch0 scale 0.1 dl2 0.0",
+   "interval_loss": 4.073970794677734,
+   "point_loss": 4.073970794677734,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch0 scale 0.1 dl2 delta 1.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": 1.4901161193847656e-08,
+   "min_slack_hi": -1.4901161193847656e-08,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch0 scale 0.1 dl2 1.0",
+   "interval_loss": 11.933618545532227,
+   "point_loss": 11.933616638183594,
+   "violations": 0
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 1.0 uniform",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -8.58306884765625e-06,
+   "min_slack_hi": -9.5367431640625e-06,
+   "mean_width": 110.3504867553711
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 1.0 corner",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -8.58306884765625e-06,
+   "min_slack_hi": -9.5367431640625e-06,
+   "mean_width": 110.3504867553711
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 1.0 synonyms",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -8.58306884765625e-06,
+   "min_slack_hi": -9.5367431640625e-06,
+   "mean_width": 110.3504867553711
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 1.0 pgd-min-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -8.58306884765625e-06,
+   "min_slack_hi": -9.5367431640625e-06,
+   "mean_width": 110.3504867553711
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch0 scale 1.0 pgd-max-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -8.58306884765625e-06,
+   "min_slack_hi": -9.5367431640625e-06,
+   "mean_width": 110.3504867553711
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch0 scale 1.0 vehicle delta 0.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 9.5367431640625e-07,
+   "min_slack_hi": -9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch0 scale 1.0 vehicle 0.0",
+   "interval_loss": 1.0064096450805664,
+   "point_loss": 1.00640869140625,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch0 scale 1.0 vehicle delta 1.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 9.5367431640625e-07,
+   "min_slack_hi": -9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch0 scale 1.0 vehicle 1.0",
+   "interval_loss": 2.0064096450805664,
+   "point_loss": 2.00640869140625,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch0 scale 1.0 dl2 delta 0.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 0.0,
+   "min_slack_hi": 0.0,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch0 scale 1.0 dl2 0.0",
+   "interval_loss": 4.073970794677734,
+   "point_loss": 4.073970794677734,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch0 scale 1.0 dl2 delta 1.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 7.555633783340454e-05,
+   "min_slack_hi": -1.4901161193847656e-08,
+   "mean_width": 7.55414366722107e-05
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch0 scale 1.0 dl2 1.0",
+   "interval_loss": 11.94438648223877,
+   "point_loss": 11.933616638183594,
+   "violations": 0
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 0.1 uniform",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 1.9757238626480103
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 0.1 corner",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 1.9757238626480103
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 0.1 pgd-min-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 1.9757238626480103
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 0.1 pgd-max-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 1.9757238626480103
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch256 scale 0.1 vehicle delta 0.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-07,
+   "min_slack_hi": 9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch256 scale 0.1 vehicle 0.0",
+   "interval_loss": 1.0143232345581055,
+   "point_loss": 1.0143241882324219,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch256 scale 0.1 vehicle delta 1.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-07,
+   "min_slack_hi": 9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch256 scale 0.1 vehicle 1.0",
+   "interval_loss": 2.0143232345581055,
+   "point_loss": 2.014324188232422,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch256 scale 0.1 dl2 delta 0.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": -2.2351741790771484e-08,
+   "min_slack_hi": 2.2351741790771484e-08,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch256 scale 0.1 dl2 0.0",
+   "interval_loss": 10.910477638244629,
+   "point_loss": 10.910480499267578,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch256 scale 0.1 dl2 delta 1.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": -7.450580596923828e-09,
+   "min_slack_hi": 7.450580596923828e-09,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch256 scale 0.1 dl2 1.0",
+   "interval_loss": 23.614944458007812,
+   "point_loss": 23.614948272705078,
+   "violations": 0
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 1.0 uniform",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-06,
+   "min_slack_hi": -7.62939453125e-06,
+   "mean_width": 67.14451599121094
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 1.0 corner",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-06,
+   "min_slack_hi": -7.62939453125e-06,
+   "mean_width": 67.14451599121094
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 1.0 synonyms",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-06,
+   "min_slack_hi": -7.62939453125e-06,
+   "mean_width": 67.14451599121094
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 1.0 pgd-min-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-06,
+   "min_slack_hi": -7.62939453125e-06,
+   "mean_width": 67.14451599121094
+  },
+  {
+   "test": "e2e margins int_dl2_lam1 batch256 scale 1.0 pgd-max-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-06,
+   "min_slack_hi": -7.62939453125e-06,
+   "mean_width": 67.14451599121094
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch256 scale 1.0 vehicle delta 0.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-07,
+   "min_slack_hi": 9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch256 scale 1.0 vehicle 0.0",
+   "interval_loss": 1.0143232345581055,
+   "point_loss": 1.0143241882324219,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch256 scale 1.0 vehicle delta 1.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": -9.5367431640625e-07,
+   "min_slack_hi": 9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch256 scale 1.0 vehicle 1.0",
+   "interval_loss": 2.0143232345581055,
+   "point_loss": 2.014324188232422,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch256 scale 1.0 dl2 delta 0.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": -2.2351741790771484e-08,
+   "min_slack_hi": 2.2351741790771484e-08,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch256 scale 1.0 dl2 0.0",
+   "interval_loss": 10.910477638244629,
+   "point_loss": 10.910480499267578,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_dl2_lam1 batch256 scale 1.0 dl2 delta 1.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": -7.450580596923828e-09,
+   "min_slack_hi": 7.450580596923828e-09,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_dl2_lam1 batch256 scale 1.0 dl2 1.0",
+   "interval_loss": 23.614944458007812,
+   "point_loss": 23.614948272705078,
+   "violations": 0
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 0.1 uniform",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 0.0025086798705160618
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 0.1 corner",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 0.0025086798705160618
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 0.1 pgd-min-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 0.0025086798705160618
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 0.1 pgd-max-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 0.0025086798705160618
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch0 scale 0.1 vehicle delta 0.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": 9.5367431640625e-07,
+   "min_slack_hi": -9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch0 scale 0.1 vehicle 0.0",
+   "interval_loss": 3.528594970703125e-05,
+   "point_loss": 3.4332275390625e-05,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch0 scale 0.1 vehicle delta 1.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": 9.5367431640625e-07,
+   "min_slack_hi": -9.5367431640625e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch0 scale 0.1 vehicle 1.0",
+   "interval_loss": 1.000035285949707,
+   "point_loss": 1.0000343322753906,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch0 scale 0.1 dl2 delta 0.0",
+   "n_values": 108,
+   "violations": 108,
+   "min_slack_lo": 64.255615234375,
+   "min_slack_hi": -64.255615234375,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch0 scale 0.1 dl2 0.0",
+   "interval_loss": 0.0003256797790527344,
+   "point_loss": 0.0003190040588378906,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch0 scale 0.1 dl2 delta 1.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": 9.313225746154785e-10,
+   "min_slack_hi": -9.313225746154785e-10,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch0 scale 0.1 dl2 1.0",
+   "interval_loss": 115.92669677734375,
+   "point_loss": 115.92668151855469,
+   "violations": 0
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 1.0 uniform",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -3.814697265625e-06,
+   "min_slack_hi": -5.7220458984375e-06,
+   "mean_width": 0.16898107528686523
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 1.0 corner",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -3.814697265625e-06,
+   "min_slack_hi": -5.7220458984375e-06,
+   "mean_width": 0.16898107528686523
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 1.0 synonyms",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -3.814697265625e-06,
+   "min_slack_hi": -5.7220458984375e-06,
+   "mean_width": 0.16898107528686523
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 1.0 pgd-min-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -3.814697265625e-06,
+   "min_slack_hi": -5.7220458984375e-06,
+   "mean_width": 0.16898107528686523
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch0 scale 1.0 pgd-max-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -3.814697265625e-06,
+   "min_slack_hi": -5.7220458984375e-06,
+   "mean_width": 0.16898107528686523
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch0 scale 1.0 vehicle delta 0.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 1.0388685041107237e-06,
+   "min_slack_hi": -8.684801287017763e-07,
+   "mean_width": 1.7038837540894747e-07
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch0 scale 1.0 vehicle 0.0",
+   "interval_loss": 3.5371143894735724e-05,
+   "point_loss": 3.4332275390625e-05,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch0 scale 1.0 vehicle delta 1.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 1.0728836059570312e-06,
+   "min_slack_hi": -8.344650268554688e-07,
+   "mean_width": 2.384185791015625e-07
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch0 scale 1.0 vehicle 1.0",
+   "interval_loss": 1.0000354051589966,
+   "point_loss": 1.0000343322753906,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch0 scale 1.0 dl2 delta 0.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 192.425048828125,
+   "min_slack_hi": 21.840087890625,
+   "mean_width": 214.26513671875
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch0 scale 1.0 dl2 0.0",
+   "interval_loss": 0.00033986655762419105,
+   "point_loss": 0.0003190040588378906,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch0 scale 1.0 dl2 delta 1.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 3.725290298461914e-09,
+   "min_slack_hi": 2.7939677238464355e-09,
+   "mean_width": 6.51925802230835e-09
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch0 scale 1.0 dl2 1.0",
+   "interval_loss": 115.9267349243164,
+   "point_loss": 115.92668151855469,
+   "violations": 0
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 0.1 uniform",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 0.0025015142746269703
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 0.1 corner",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 0.0025015142746269703
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 0.1 pgd-min-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 0.0025015142746269703
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 0.1 pgd-max-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -1.1444091796875e-05,
+   "min_slack_hi": -1.52587890625e-05,
+   "mean_width": 0.0025015142746269703
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch256 scale 0.1 vehicle delta 0.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": -4.76837158203125e-07,
+   "min_slack_hi": 4.76837158203125e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch256 scale 0.1 vehicle 0.0",
+   "interval_loss": 2.574920654296875e-05,
+   "point_loss": 2.6226043701171875e-05,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch256 scale 0.1 vehicle delta 1.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": -4.76837158203125e-07,
+   "min_slack_hi": 4.76837158203125e-07,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch256 scale 0.1 vehicle 1.0",
+   "interval_loss": 1.000025749206543,
+   "point_loss": 1.0000262260437012,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch256 scale 0.1 dl2 delta 0.0",
+   "n_values": 108,
+   "violations": 108,
+   "min_slack_lo": 67.760986328125,
+   "min_slack_hi": -67.760986328125,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch256 scale 0.1 dl2 0.0",
+   "interval_loss": 0.0002808570861816406,
+   "point_loss": 0.00027561187744140625,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch256 scale 0.1 dl2 delta 1.0",
+   "n_values": 108,
+   "violations": 0,
+   "min_slack_lo": 1.862645149230957e-09,
+   "min_slack_hi": -1.862645149230957e-09,
+   "mean_width": 0.0
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch256 scale 0.1 dl2 1.0",
+   "interval_loss": 125.86234283447266,
+   "point_loss": 125.86231231689453,
+   "violations": 0
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 1.0 uniform",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -5.7220458984375e-06,
+   "min_slack_hi": -3.814697265625e-06,
+   "mean_width": 0.16130739450454712
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 1.0 corner",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -5.7220458984375e-06,
+   "min_slack_hi": -3.814697265625e-06,
+   "mean_width": 0.16130739450454712
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 1.0 synonyms",
+   "n_values": 5419008,
+   "violations": 0,
+   "min_slack_lo": -5.7220458984375e-06,
+   "min_slack_hi": -3.814697265625e-06,
+   "mean_width": 0.16130739450454712
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 1.0 pgd-min-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -5.7220458984375e-06,
+   "min_slack_hi": -3.814697265625e-06,
+   "mean_width": 0.16130739450454712
+  },
+  {
+   "test": "e2e margins int_vehicle_lam1 batch256 scale 1.0 pgd-max-margin",
+   "n_values": 451584,
+   "violations": 0,
+   "min_slack_lo": -5.7220458984375e-06,
+   "min_slack_hi": -3.814697265625e-06,
+   "mean_width": 0.16130739450454712
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch256 scale 1.0 vehicle delta 0.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": -3.990226105088368e-07,
+   "min_slack_hi": 5.546517058974132e-07,
+   "mean_width": 1.556290953885764e-07
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch256 scale 1.0 vehicle 0.0",
+   "interval_loss": 2.5827021090663038e-05,
+   "point_loss": 2.6226043701171875e-05,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch256 scale 1.0 vehicle delta 1.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": -3.5762786865234375e-07,
+   "min_slack_hi": 5.960464477539062e-07,
+   "mean_width": 2.384185791015625e-07
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch256 scale 1.0 vehicle 1.0",
+   "interval_loss": 1.0000258684158325,
+   "point_loss": 1.0000262260437012,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch256 scale 1.0 dl2 delta 0.0",
+   "n_values": 156,
+   "violations": 156,
+   "min_slack_lo": 94.04736328125,
+   "min_slack_hi": -42.78369140625,
+   "mean_width": 51.263671875
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch256 scale 1.0 dl2 0.0",
+   "interval_loss": 0.00028294598450884223,
+   "point_loss": 0.00027561187744140625,
+   "violations": 0
+  },
+  {
+   "test": "e2e lambda int_vehicle_lam1 batch256 scale 1.0 dl2 delta 1.0",
+   "n_values": 156,
+   "violations": 0,
+   "min_slack_lo": 2.7939677238464355e-09,
+   "min_slack_hi": -9.313225746154785e-10,
+   "mean_width": 1.862645149230957e-09
+  },
+  {
+   "test": "e2e loss int_vehicle_lam1 batch256 scale 1.0 dl2 1.0",
+   "interval_loss": 125.86235809326172,
+   "point_loss": 125.86231231689453,
+   "violations": 0
+  }
+ ]
+}

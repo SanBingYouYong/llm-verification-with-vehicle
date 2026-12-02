@@ -1,0 +1,43 @@
+2886 train, 550 test, vocab 196; sampler interval, logic dl2, lam 3.0, delta 1.0, init None
+step 250 clean 0.1218 vehicle 0 loss 0.1218 frac 0 nan_grad_steps 0 time 32.74
+step 500 clean 0.04836 vehicle 0 loss 0.04836 frac 0 nan_grad_steps 0 time 65.32
+step 750 clean 0.02184 vehicle 0 loss 0.02184 frac 0 nan_grad_steps 0 time 97.11
+step 1000 clean 0.02254 vehicle 0 loss 0.02254 frac 0 nan_grad_steps 0 time 127.6
+step 1250 clean 0.02397 vehicle 0 loss 0.02397 frac 0 nan_grad_steps 0 time 157.8
+step 1500 clean 0.02267 vehicle 0 loss 0.02267 frac 0 nan_grad_steps 0 time 187.7
+step 1750 clean 0.01834 vehicle 0 loss 0.01834 frac 0 nan_grad_steps 0 time 216.5
+step 2000 clean 0.02924 vehicle 0 loss 0.02924 frac 0 nan_grad_steps 0 time 245.5
+step 2250 clean 0.1637 vehicle 4.085 loss 0.6743 frac 0.04167 nan_grad_steps 0 time 305.1
+step 2500 clean 0.1051 vehicle 2.775 loss 0.7989 frac 0.08333 nan_grad_steps 0 time 364.8
+step 2750 clean 0.1151 vehicle 2.757 loss 1.149 frac 0.125 nan_grad_steps 0 time 423.3
+step 3000 clean 0.07974 vehicle 1.34 loss 0.7497 frac 0.1667 nan_grad_steps 0 time 484.3
+step 3250 clean 0.09157 vehicle 1.209 loss 0.8475 frac 0.2083 nan_grad_steps 0 time 548.9
+step 3500 clean 0.09619 vehicle 1.866 loss 1.495 frac 0.25 nan_grad_steps 0 time 614.7
+step 3750 clean 0.08401 vehicle 1.684 loss 1.557 frac 0.2917 nan_grad_steps 0 time 675.4
+step 4000 clean 0.08032 vehicle 0.9792 loss 1.06 frac 0.3333 nan_grad_steps 0 time 735.2
+step 4250 clean 0.07396 vehicle 0.8804 loss 1.064 frac 0.375 nan_grad_steps 0 time 789.5
+step 4500 clean 0.0628 vehicle 0.7157 loss 0.9574 frac 0.4167 nan_grad_steps 0 time 845.1
+step 4750 clean 0.06814 vehicle 0.6544 loss 0.968 frac 0.4583 nan_grad_steps 0 time 902.1
+step 5000 clean 0.06323 vehicle 0.6581 loss 1.05 frac 0.5 nan_grad_steps 0 time 960.3
+step 5250 clean 0.07122 vehicle 0.8249 loss 1.412 frac 0.5417 nan_grad_steps 0 time 1018
+step 5500 clean 0.06582 vehicle 0.7992 loss 1.464 frac 0.5833 nan_grad_steps 0 time 1076
+step 5750 clean 0.05655 vehicle 0.4188 loss 0.8418 frac 0.625 nan_grad_steps 0 time 1129
+step 6000 clean 0.06639 vehicle 1.253 loss 2.572 frac 0.6667 nan_grad_steps 0 time 1189
+step 6250 clean 0.07442 vehicle 0.7842 loss 1.741 frac 0.7083 nan_grad_steps 0 time 1250
+step 6500 clean 0.06952 vehicle 0.7112 loss 1.67 frac 0.75 nan_grad_steps 0 time 1306
+step 6750 clean 0.07129 vehicle 0.8122 loss 2 frac 0.7917 nan_grad_steps 0 time 1357
+step 7000 clean 0.06533 vehicle 0.6643 loss 1.726 frac 0.8333 nan_grad_steps 0 time 1408
+step 7250 clean 0.05756 vehicle 0.7448 loss 2.013 frac 0.875 nan_grad_steps 0 time 1458
+step 7500 clean 0.06897 vehicle 0.9255 loss 2.614 frac 0.9167 nan_grad_steps 0 time 1509
+step 7750 clean 0.07637 vehicle 0.9391 loss 2.776 frac 0.9583 nan_grad_steps 0 time 1560
+step 8000 clean 0.06987 vehicle 0.7574 loss 2.342 frac 1 nan_grad_steps 0 time 1612
+step 8250 clean 0.06388 vehicle 0.5206 loss 1.626 frac 1 nan_grad_steps 0 time 1661
+step 8500 clean 0.07248 vehicle 0.7363 loss 2.281 frac 1 nan_grad_steps 0 time 1713
+step 8750 clean 0.05989 vehicle 0.3684 loss 1.165 frac 1 nan_grad_steps 0 time 1758
+step 9000 clean 0.07528 vehicle 0.7272 loss 2.257 frac 1 nan_grad_steps 0 time 1803
+step 9250 clean 0.06149 vehicle 0.5015 loss 1.566 frac 1 nan_grad_steps 0 time 1849
+step 9500 clean 0.06115 vehicle 0.5083 loss 1.586 frac 1 nan_grad_steps 0 time 1896
+step 9750 clean 0.06782 vehicle 0.6272 loss 1.949 frac 1 nan_grad_steps 0 time 1946
+step 10000 clean 0.06815 vehicle 0.8123 loss 2.505 frac 1 nan_grad_steps 0 time 1990
+constrained-greedy test accuracy 0.5691; IBP-certified (teacher-forced) 0.5673; PGD-robust 0.5690909090909091; 1990s; steps with non-finite grads 0
+wrote runs/vehicle/pdt/int_dl2_lam3_s1/

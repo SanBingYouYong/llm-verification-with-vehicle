@@ -1,0 +1,4 @@
+mini clean-up: constrained-greedy accuracy 0.6182 (340/550)
+20 problems, 504 decoding steps, 97 with competitors (the rest are forced by the trie)
+wrote runs/vehicle/pdt/int_dl2_lam3/problems.pt
+runs/vehicle/pdt/int_dl2_lam3: whole synonym box certified on 17/18, mean alpha 0.995, 1153s

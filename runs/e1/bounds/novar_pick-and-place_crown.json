@@ -1,0 +1,576 @@
+{
+  "kind": "mini",
+  "domain": "pick-and-place",
+  "model_path": "runs/tiny/pick-and-place_novar/model.pt",
+  "method": "CROWN",
+  "accuracy_constrained": 0.88,
+  "results": [
+    {
+      "region": "eps",
+      "natural": "pick up any block that isn t yellow and place it in the crate",
+      "canonical": "globally ( and ( until ( scan , not ( any non yellow cubes ) ) , finally ( any non yellow cubes ) ) )",
+      "n_cmd_tokens": 18,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0013252366431597412,
+      "attack_eps": 0.075,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 17.30020523071289,
+          "eps": 0.0013252366431597412,
+          "oom_probes": 0,
+          "time_s": 40.69143104553223,
+          "peak_gb": 1.48397056
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 14.188823699951172,
+          "eps": 0.0013252366431597412,
+          "oom_probes": 0,
+          "time_s": 43.48455500602722,
+          "peak_gb": 1.484000768
+        }
+      ],
+      "time_s": 91.69526433944702
+    },
+    {
+      "region": "eps",
+      "natural": "pick up every cube in sight except for green ones and place them into the basket",
+      "canonical": "globally ( and ( until ( scan , not ( any non green cubes ) ) , finally ( any non green cubes ) ) )",
+      "n_cmd_tokens": 17,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0012054161090051237,
+      "attack_eps": 0.075,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 20.861225128173828,
+          "eps": 0.0012054161090051237,
+          "oom_probes": 0,
+          "time_s": 38.4072961807251,
+          "peak_gb": 1.28892416
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 10.227840423583984,
+          "eps": 0.0012054161090051237,
+          "oom_probes": 0,
+          "time_s": 28.176389694213867,
+          "peak_gb": 1.288944128
+        }
+      ],
+      "time_s": 73.87360954284668
+    },
+    {
+      "region": "eps",
+      "natural": "pick up the yellow green and blue blocks and put them in the bin while ignoring the red blocks",
+      "canonical": "globally ( and ( until ( scan , not ( any non red cubes ) ) , finally ( any non red cubes ) ) )",
+      "n_cmd_tokens": 20,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0009447265771954696,
+      "attack_eps": 0.03,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 5.819951057434082,
+          "eps": 0.0009447265771954696,
+          "oom_probes": 0,
+          "time_s": 34.3210973739624,
+          "peak_gb": 1.959935488
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 11.224096298217773,
+          "eps": 0.0009447265771954696,
+          "oom_probes": 0,
+          "time_s": 37.755409479141235,
+          "peak_gb": 1.959962624
+        }
+      ],
+      "time_s": 77.46905183792114
+    },
+    {
+      "region": "eps",
+      "natural": "pick up all blocks that are not yellow and place them in the black bin",
+      "canonical": "globally ( and ( until ( scan , not ( any non yellow cubes ) ) , finally ( any non yellow cubes ) ) )",
+      "n_cmd_tokens": 15,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0012898358734066658,
+      "attack_eps": 0.03,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 26.26072120666504,
+          "eps": 0.0012898358734066658,
+          "oom_probes": 0,
+          "time_s": 32.11184477806091,
+          "peak_gb": 0.939368448
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 10.230504989624023,
+          "eps": 0.0012898358734066658,
+          "oom_probes": 0,
+          "time_s": 33.394031047821045,
+          "peak_gb": 0.939387904
+        }
+      ],
+      "time_s": 71.07822036743164
+    },
+    {
+      "region": "eps",
+      "natural": "pick up all blocks except for the yellow ones",
+      "canonical": "globally ( and ( until ( scan , not ( any non yellow cubes ) ) , finally ( any non yellow cubes ) ) )",
+      "n_cmd_tokens": 9,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0014180478843204153,
+      "attack_eps": 0.05,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 17.566404342651367,
+          "eps": 0.0014180478843204153,
+          "oom_probes": 0,
+          "time_s": 30.417032957077026,
+          "peak_gb": 0.568142848
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 12.916521072387695,
+          "eps": 0.0014180478843204153,
+          "oom_probes": 0,
+          "time_s": 35.25557255744934,
+          "peak_gb": 0.681187328
+        }
+      ],
+      "time_s": 72.76361632347107
+    },
+    {
+      "region": "eps",
+      "natural": "pick the object and place in bin while avoiding orange color object",
+      "canonical": "globally ( and ( until ( scan , not ( any non red cubes ) ) , finally ( any non red cubes ) ) )",
+      "n_cmd_tokens": 13,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.001339667524053303,
+      "attack_eps": 0.015,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 2.9014201164245605,
+          "eps": 0.001339667524053303,
+          "oom_probes": 0,
+          "time_s": 37.41998553276062,
+          "peak_gb": 0.702182912
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 9.973759651184082,
+          "eps": 0.001339667524053303,
+          "oom_probes": 0,
+          "time_s": 38.8022985458374,
+          "peak_gb": 0.761520128
+        }
+      ],
+      "time_s": 79.87567591667175
+    },
+    {
+      "region": "eps",
+      "natural": "pick up all blocks except for the green ones",
+      "canonical": "globally ( and ( until ( scan , not ( any non green cubes ) ) , finally ( any non green cubes ) ) )",
+      "n_cmd_tokens": 9,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0019308267909876272,
+      "attack_eps": 0.1,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 23.248878479003906,
+          "eps": 0.0019308267909876272,
+          "oom_probes": 0,
+          "time_s": 45.60662388801575,
+          "peak_gb": 0.568139264
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 13.208053588867188,
+          "eps": 0.0019308267909876272,
+          "oom_probes": 0,
+          "time_s": 51.15383172035217,
+          "peak_gb": 0.681183232
+        }
+      ],
+      "time_s": 105.04745292663574
+    },
+    {
+      "region": "eps",
+      "natural": "move arm around empty area of the table and pick up colored objects when they appear placing them into the bin",
+      "canonical": "globally ( and ( until ( scan , not ( any cubes ) ) , finally ( any cubes ) ) )",
+      "n_cmd_tokens": 21,
+      "n_steps": 34,
+      "n_branching": 1,
+      "certified_eps": 0.0010330248790212284,
+      "attack_eps": 0.03,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 10.261192321777344,
+          "eps": 0.0010330248790212284,
+          "oom_probes": 0,
+          "time_s": 35.16786813735962,
+          "peak_gb": 2.230043648
+        }
+      ],
+      "time_s": 40.127718925476074
+    },
+    {
+      "region": "eps",
+      "natural": "move your arm from side to side while waiting for blocks to appear then place each block except blue ones into the bin",
+      "canonical": "globally ( and ( until ( scan , not ( any non blue cubes ) ) , finally ( any non blue cubes ) ) )",
+      "n_cmd_tokens": 23,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0009654133954938136,
+      "attack_eps": 0.05,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 14.08726692199707,
+          "eps": 0.0009654133954938136,
+          "oom_probes": 0,
+          "time_s": 44.28792357444763,
+          "peak_gb": 2.83432192
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 12.225844383239746,
+          "eps": 0.0009654133954938136,
+          "oom_probes": 0,
+          "time_s": 55.143883228302,
+          "peak_gb": 2.834349056
+        }
+      ],
+      "time_s": 102.80158352851868
+    },
+    {
+      "region": "eps",
+      "natural": "swing your arm back and forth all the time and when an object is there pick it up and place it in the box",
+      "canonical": "globally ( and ( until ( scan , not ( any cubes ) ) , finally ( any cubes ) ) )",
+      "n_cmd_tokens": 24,
+      "n_steps": 34,
+      "n_branching": 1,
+      "certified_eps": 0.0010136300849514894,
+      "attack_eps": 0.05,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 15.226526260375977,
+          "eps": 0.0010136300849514894,
+          "oom_probes": 0,
+          "time_s": 45.754279136657715,
+          "peak_gb": 3.176003072
+        }
+      ],
+      "time_s": 51.60456871986389
+    },
+    {
+      "region": "eps",
+      "natural": "pick up and put all blocks except yellow one s in the basket",
+      "canonical": "globally ( and ( until ( scan , not ( any non yellow cubes ) ) , finally ( any non yellow cubes ) ) )",
+      "n_cmd_tokens": 14,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0012656195145788064,
+      "attack_eps": 0.075,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 12.558162689208984,
+          "eps": 0.0012656195145788064,
+          "oom_probes": 0,
+          "time_s": 26.34255051612854,
+          "peak_gb": 0.7967872
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 13.046586036682129,
+          "eps": 0.0012656195145788064,
+          "oom_probes": 0,
+          "time_s": 27.500683546066284,
+          "peak_gb": 0.837970944
+        }
+      ],
+      "time_s": 58.90100955963135
+    },
+    {
+      "region": "eps",
+      "natural": "hover back and fourth picking up all squares below except for green ones",
+      "canonical": "globally ( and ( until ( scan , not ( any non green cubes ) ) , finally ( any non green cubes ) ) )",
+      "n_cmd_tokens": 14,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.00122848053610687,
+      "attack_eps": 0.03,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 18.58546257019043,
+          "eps": 0.00122848053610687,
+          "oom_probes": 0,
+          "time_s": 28.961247444152832,
+          "peak_gb": 0.7967872
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 9.136526107788086,
+          "eps": 0.00122848053610687,
+          "oom_probes": 0,
+          "time_s": 25.282657623291016,
+          "peak_gb": 0.837970944
+        }
+      ],
+      "time_s": 59.43200445175171
+    },
+    {
+      "region": "eps",
+      "natural": "pick up and place in box all objects that are not green",
+      "canonical": "globally ( and ( until ( scan , not ( any non green cubes ) ) , finally ( any non green cubes ) ) )",
+      "n_cmd_tokens": 12,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0013690024229745907,
+      "attack_eps": 0.075,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 28.685317993164062,
+          "eps": 0.0013690024229745907,
+          "oom_probes": 0,
+          "time_s": 22.042726516723633,
+          "peak_gb": 0.639310848
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 16.698755264282227,
+          "eps": 0.0013690024229745907,
+          "oom_probes": 0,
+          "time_s": 22.866779565811157,
+          "peak_gb": 0.690796032
+        }
+      ],
+      "time_s": 52.2392692565918
+    },
+    {
+      "region": "eps",
+      "natural": "pick up any block that is not green and place it in the black bin",
+      "canonical": "globally ( and ( until ( scan , not ( any non green cubes ) ) , finally ( any non green cubes ) ) )",
+      "n_cmd_tokens": 15,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0011234755673330198,
+      "attack_eps": 0.05,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 29.69799041748047,
+          "eps": 0.0011234755673330198,
+          "oom_probes": 0,
+          "time_s": 28.640730142593384,
+          "peak_gb": 0.93937152
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 11.170717239379883,
+          "eps": 0.0011234755673330198,
+          "oom_probes": 0,
+          "time_s": 34.59021878242493,
+          "peak_gb": 0.939391488
+        }
+      ],
+      "time_s": 68.21258687973022
+    },
+    {
+      "region": "eps",
+      "natural": "hover over the table from side to side and grab things on it and put them in the bin",
+      "canonical": "globally ( and ( until ( scan , not ( any cubes ) ) , finally ( any cubes ) ) )",
+      "n_cmd_tokens": 19,
+      "n_steps": 34,
+      "n_branching": 1,
+      "certified_eps": 0.001070033711820242,
+      "attack_eps": 0.05,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 12.784961700439453,
+          "eps": 0.001070033711820242,
+          "oom_probes": 0,
+          "time_s": 35.377360105514526,
+          "peak_gb": 1.714491904
+        }
+      ],
+      "time_s": 40.27631497383118
+    },
+    {
+      "region": "eps",
+      "natural": "hover over the table from side to side and grab all non yellow objects on it and put them in the bin",
+      "canonical": "globally ( and ( until ( scan , not ( any non yellow cubes ) ) , finally ( any non yellow cubes ) ) )",
+      "n_cmd_tokens": 22,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0010816856149932154,
+      "attack_eps": 0.1,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 18.12775421142578,
+          "eps": 0.0011511892299529828,
+          "oom_probes": 0,
+          "time_s": 44.17361068725586,
+          "peak_gb": 2.51901696
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 10.440481185913086,
+          "eps": 0.0010816856149932154,
+          "oom_probes": 0,
+          "time_s": 48.99420094490051,
+          "peak_gb": 2.519044608
+        }
+      ],
+      "time_s": 101.96830463409424
+    },
+    {
+      "region": "eps",
+      "natural": "go back and forth between the middle of the table and the bin picking up blocks from the table when they are available then dropping them into the bin when you return to the it",
+      "canonical": "globally ( and ( until ( scan , not ( any cubes ) ) , finally ( any cubes ) ) )",
+      "n_cmd_tokens": 35,
+      "n_steps": 34,
+      "n_branching": 1,
+      "certified_eps": 0.000829589046080808,
+      "attack_eps": 0.02,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 10.271923065185547,
+          "eps": 0.000829589046080808,
+          "oom_probes": 0,
+          "time_s": 93.15496468544006,
+          "peak_gb": 8.883592192
+        }
+      ],
+      "time_s": 97.26881718635559
+    },
+    {
+      "region": "eps",
+      "natural": "pick the object and place in bin while avoiding yellow color object",
+      "canonical": "globally ( and ( until ( scan , not ( any non yellow cubes ) ) , finally ( any non yellow cubes ) ) )",
+      "n_cmd_tokens": 13,
+      "n_steps": 38,
+      "n_branching": 2,
+      "certified_eps": 0.0009071260877501994,
+      "attack_eps": 0.005,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 1.180986762046814,
+          "eps": 0.0009071260877501994,
+          "oom_probes": 0,
+          "time_s": 27.276792526245117,
+          "peak_gb": 0.702175744
+        },
+        {
+          "t": 13,
+          "n_competitors": 3,
+          "clean_margin": 11.236538887023926,
+          "eps": 0.0011989061670743806,
+          "oom_probes": 0,
+          "time_s": 27.42610478401184,
+          "peak_gb": 0.761520128
+        }
+      ],
+      "time_s": 56.03645348548889
+    },
+    {
+      "region": "eps",
+      "natural": "scan for blocks once found grab it and drop into basket then continue to scan",
+      "canonical": "globally ( and ( until ( scan , not ( any cubes ) ) , finally ( any cubes ) ) )",
+      "n_cmd_tokens": 15,
+      "n_steps": 34,
+      "n_branching": 1,
+      "certified_eps": 0.0010054299011128028,
+      "attack_eps": 0.03,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 9.426559448242188,
+          "eps": 0.0010054299011128028,
+          "oom_probes": 0,
+          "time_s": 30.175249814987183,
+          "peak_gb": 0.93937152
+        }
+      ],
+      "time_s": 35.241692543029785
+    },
+    {
+      "region": "eps",
+      "natural": "pick up each block and put everyone in the black basket",
+      "canonical": "globally ( and ( until ( scan , not ( any cubes ) ) , finally ( any cubes ) ) )",
+      "n_cmd_tokens": 11,
+      "n_steps": 34,
+      "n_branching": 1,
+      "certified_eps": 0.0013616090206382248,
+      "attack_eps": 0.03,
+      "steps": [
+        {
+          "t": 12,
+          "n_competitors": 1,
+          "clean_margin": 4.422696113586426,
+          "eps": 0.0013616090206382248,
+          "oom_probes": 0,
+          "time_s": 23.04104232788086,
+          "peak_gb": 0.575410688
+        }
+      ],
+      "time_s": 28.02337884902954
+    }
+  ],
+  "time_s": 1363.9618456363678
+}

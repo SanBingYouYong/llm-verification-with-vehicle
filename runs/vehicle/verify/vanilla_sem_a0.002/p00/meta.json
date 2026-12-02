@@ -1,0 +1,17 @@
+{
+ "problem": 0,
+ "natural": "move to the blue room and move into the green room",
+ "canonical": "finally ( and (  go to the blue room , finally ( go to the green room )  )  )",
+ "n_enc": 12,
+ "d_model": 128,
+ "T": 25,
+ "V": 196,
+ "region": "semantic",
+ "scale": 0.002,
+ "n_branching": 5,
+ "n_competitor_pairs": 8,
+ "box_width_max": 0.010772705078125,
+ "onnx_vs_torch_max_abs": 2.288818359375e-05,
+ "model_path": "runs/tiny/clean-up_novar/model.pt",
+ "problems_pt": "runs/e1/problems/novar_clean-up.pt"
+}
